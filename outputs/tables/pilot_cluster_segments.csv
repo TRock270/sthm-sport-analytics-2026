@@ -1,0 +1,9 @@
+position_primary,tier,in_pilot,list_size_target,listed_per_draft,days_baseline,days_per_treated_prospect,dose_p05,dose_p50,dose_p95,share_listed_in_multi_segment_school_years
+QB,no additional days,False,0,0.0,0,,,,,
+RB,hold,True,22,21.8,12,1.100917,0.857143,1.090909,1.5,0.844037
+WR,hold,True,33,33.0,15,0.909091,0.714286,0.882353,1.25,0.787879
+TE,hold,True,17,16.8,9,1.071429,0.818182,1.125,1.8,0.904762
+OL,increase,True,49,49.0,19,0.77551,0.633333,0.791667,1.0,0.783673
+DL,increase,True,44,44.0,18,0.818182,0.666667,0.818182,1.0,0.854545
+LB,hold,True,17,17.0,9,1.058824,0.75,1.0,1.8,0.882353
+DB,increase,True,49,49.0,18,0.734694,0.6,0.75,0.947368,0.812245

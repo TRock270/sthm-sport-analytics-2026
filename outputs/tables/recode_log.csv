@@ -1,0 +1,64 @@
+rule_id,variables,rule,handling,rows_affected,share_of_rows
+M-DNP-forty_yd_dash,"forty_yd_dash, dnp_forty_yd_dash","forty_yd_dash_raw == ""DNP""","value missing (never 0), indicator True, row kept",929,0.1036
+M-DNP-vertical_jump,"vertical_jump, dnp_vertical_jump","vertical_jump_raw == ""DNP""","value missing (never 0), indicator True, row kept",2178,0.2429
+M-DNP-bench_press,"bench_press, dnp_bench_press","bench_press_raw == ""DNP""","value missing (never 0), indicator True, row kept",3573,0.3984
+M-DNP-broad_jump,"broad_jump, dnp_broad_jump","broad_jump_raw == ""DNP""","value missing (never 0), indicator True, row kept",2288,0.2551
+M-DNP-three_cone_drill,"three_cone_drill, dnp_three_cone_drill","three_cone_drill_raw == ""DNP""","value missing (never 0), indicator True, row kept",3894,0.4342
+M-DNP-shuttle_20yd,"shuttle_20yd, dnp_shuttle_20yd","shuttle_20yd_raw == ""DNP""","value missing (never 0), indicator True, row kept",3741,0.4171
+M-NA,"team, round, pick","team_raw/round_raw/pick_raw == ""NA"" (asserted: exactly when drafted_raw == ""N"")",not applicable (undrafted); converted to missing only after the assertion,3219,0.3589
+C-POS-FINE,position_fine,data/reference/position_crosswalk.csv (25 raw labels): position_fine != position_raw,raw label kept in position_raw,1093,0.1219
+C-POS-PRIMARY,position_primary,data/reference/position_crosswalk.csv (25 raw labels): position_primary != position_raw,raw label kept in position_raw,5350,0.5966
+C-POS-COARSE,position_coarse,data/reference/position_crosswalk.csv (25 raw labels): position_coarse != position_raw,raw label kept in position_raw,8267,0.9218
+C-SCHOOL,school_clean,data/reference/school_crosswalk.csv (358 raw -> 302 cleaned),"abbreviations, aliases, renames, one encoding error; raw kept in school_raw",667,0.0744
+C-FRANCHISE,"franchise_current, franchise_abbr",data/reference/franchise_crosswalk.csv (37 -> 32),historical team label -> current franchise; team keeps the label of the draft year,498,0.0555
+D-N_to_Y,"drafted, team, round, pick","draft_recode_type == ""N_to_Y""",corrected from nflverse draft_picks (X-01); raw kept in *_raw,195,0.0217
+D-Y_to_N,"drafted, team, round, pick","draft_recode_type == ""Y_to_N""",corrected from nflverse draft_picks (X-01); raw kept in *_raw,8,0.0009
+D-pick_team_or_round_changed,"drafted, team, round, pick","draft_recode_type == ""pick_team_or_round_changed""",corrected from nflverse draft_picks (X-01); raw kept in *_raw,5,0.0006
+D-TIER-T1_exact,draft_match_tier,"draft_match_tier == ""T1_exact""",match evidence for the draft fields (see codebook),5652,0.6302
+D-TIER-T1_name,draft_match_tier,"draft_match_tier == ""T1_name""",match evidence for the draft fields (see codebook),42,0.0047
+D-TIER-T1_school,draft_match_tier,"draft_match_tier == ""T1_school""",match evidence for the draft fields (see codebook),41,0.0046
+D-TIER-T2,draft_match_tier,"draft_match_tier == ""T2""",match evidence for the draft fields (see codebook),158,0.0176
+D-TIER-T3,draft_match_tier,"draft_match_tier == ""T3""",match evidence for the draft fields (see codebook),21,0.0023
+D-TIER-T4_signed,draft_match_tier,"draft_match_tier == ""T4_signed""",match evidence for the draft fields (see codebook),22,0.0025
+D-TIER-no_match,draft_match_tier,"draft_match_tier == ""no_match""",match evidence for the draft fields (see codebook),3024,0.3372
+D-TIER-undrafted_copy,draft_match_tier,"draft_match_tier == ""undrafted_copy""",match evidence for the draft fields (see codebook),8,0.0009
+F-NAME-MERGE-COPY,flag_name_merge_copy,coded Y and raw team/round/pick equal a pick (any year) made by a player with the same name (DQ-02),flag; draft fields corrected (undrafted unless an own pick is found),11,0.0012
+F-RAW-PICK-WRONG,flag_raw_pick_wrong,"coded Y, raw pick belongs to another player, not a namesake copy (DQ-03)",flag; re-matched to the own pick,2,0.0002
+F-DRAFT-RECODED,flag_draft_recoded,"draft_recode_type != ""none""",flag; raw values kept in *_raw,208,0.0232
+F-SCHOOL-EXT,flag_school_disagrees_external,matched draft record lists a different college than school_clean,"flag only, school not recoded",48,0.0054
+F-flag_all_dnp,flag_all_dnp,n_tests_completed == 0,"flag only, row kept",520,0.058
+F-flag_forty_only_pre2017,flag_forty_only_pre2017,year <= 2016 and only the 40-yd dash recorded (other five tests DNP),"flag only, row kept",664,0.074
+F-flag_implausible_body,flag_implausible_body,"position_primary == ""OL"" and weight_lb < 260","flag only, row kept",4,0.0004
+F-flag_implausible_three_cone,flag_implausible_three_cone,three_cone_drill - shuttle_20yd < 2.0 s,"flag only, row kept",1,0.0001
+F-flag_two_way,flag_two_way,"position_raw == ""CB/WR""","flag only, row kept",1,0.0001
+F-flag_reentry,flag_reentry,"same name key and position group in another year <= 3 years apart, and same school or same height with weight within 5 lb","flag only, row kept",4,0.0004
+F-flag_duplicate_row,flag_duplicate_row,"same year, name key and identical measurements (>= 2 tests observed); the row without a draft-record match when its twin has one","flag only, row kept",1,0.0001
+Z-THREE-CONE,z_three_cone_drill,flag_implausible_three_cone,"value kept in three_cone_drill, left out of the z-score",1,0.0001
+Z-SMALL-forty_yd_dash,z_forty_yd_dash,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,93,0.0104
+Z-ZERO-SD-forty_yd_dash,z_forty_yd_dash,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-forty_yd_dash,"z_forty_yd_dash_fb, z_source_forty_yd_dash","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_forty_yd_dash missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',82,0.0091
+Z-NONE-forty_yd_dash,z_forty_yd_dash_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,11,0.0012
+Z-SMALL-vertical_jump,z_vertical_jump,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,81,0.009
+Z-ZERO-SD-vertical_jump,z_vertical_jump,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-vertical_jump,"z_vertical_jump_fb, z_source_vertical_jump","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_vertical_jump missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',64,0.0071
+Z-NONE-vertical_jump,z_vertical_jump_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,17,0.0019
+Z-SMALL-bench_press,z_bench_press,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,175,0.0195
+Z-ZERO-SD-bench_press,z_bench_press,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-bench_press,"z_bench_press_fb, z_source_bench_press","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_bench_press missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',161,0.018
+Z-NONE-bench_press,z_bench_press_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,14,0.0016
+Z-SMALL-broad_jump,z_broad_jump,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,72,0.008
+Z-ZERO-SD-broad_jump,z_broad_jump,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-broad_jump,"z_broad_jump_fb, z_source_broad_jump","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_broad_jump missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',54,0.006
+Z-NONE-broad_jump,z_broad_jump_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,18,0.002
+Z-SMALL-three_cone_drill,z_three_cone_drill,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,212,0.0236
+Z-ZERO-SD-three_cone_drill,z_three_cone_drill,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-three_cone_drill,"z_three_cone_drill_fb, z_source_three_cone_drill","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_three_cone_drill missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',197,0.022
+Z-NONE-three_cone_drill,z_three_cone_drill_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,15,0.0017
+Z-SMALL-shuttle_20yd,z_shuttle_20yd,position_primary x year cell has < Z_MIN_CELL_N observed values,z-score missing; raw value kept,203,0.0226
+Z-ZERO-SD-shuttle_20yd,z_shuttle_20yd,cell has >= Z_MIN_CELL_N values but zero spread,z-score missing; raw value kept,0,0.0
+Z-FALLBACK-shuttle_20yd,"z_shuttle_20yd_fb, z_source_shuttle_20yd","all rows incl. specialists: taken, plausible result in a row with exclude_any == False, z_shuttle_20yd missing, and the position_primary x era cell (2021: its own cell, D-040) has >= Z_MIN_CELL_N values with SD > 0",z-score against position x era (D-034); z_source = 'era',186,0.0207
+Z-NONE-shuttle_20yd,z_shuttle_20yd_fb,"all rows incl. specialists: taken result, row not excluded, value plausible, but no z-score at year or era level",z-score missing; models use 0 (the reference mean) without a DNP flag,17,0.0019
+X-DUPLICATE,exclude_duplicate_row,flag_duplicate_row (DQ-05),"excluded from all analyses, row kept",1,0.0001
+X-IMPLAUSIBLE-BODY,exclude_implausible_body,flag_implausible_body (DQ-11),"excluded from all analyses (position group not trustworthy), row kept",4,0.0004
+X-ANY,exclude_any,exclude_duplicate_row | exclude_implausible_body,rows used by the analysis: exclude_any == False,5,0.0006
+X-SPECIALIST-ANALYSIS,is_specialist,"position_primary == ""ST"" in a row with exclude_any == False",kept in the dataset; not in the analysis sample of the fog models (method spec section 2),308,0.0343

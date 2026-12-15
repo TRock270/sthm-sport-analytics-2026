@@ -1,0 +1,56 @@
+{
+  "source": "CollegeFootballData.com API (X-06)",
+  "attribution": "Data provided by CollegeFootballData.com",
+  "terms": "https://collegefootballdata.com/terms (section 5: no redistribution of API data as a standalone dataset; raw files are git-ignored)",
+  "files": [
+    {
+      "file": "raw_downloads/cfbd/teams.json",
+      "url": "https://api.collegefootballdata.com/teams",
+      "accessed": "2026-11-06",
+      "records": 1933,
+      "sha256": "5178fcf85810f170097fabe39d566de22f9c5c5d6ca2626476613889ed5d2829"
+    },
+    {
+      "file": "raw_downloads/cfbd/venues.json",
+      "url": "https://api.collegefootballdata.com/venues",
+      "accessed": "2026-11-06",
+      "records": 852,
+      "sha256": "99fbd54258466db823d4efc0a643f5cc7c68e30db7d06213d51f59112c7035da"
+    },
+    {
+      "file": "raw_downloads/cfbd/games_2021.json",
+      "url": "https://api.collegefootballdata.com/games?year=2021&seasonType=regular",
+      "accessed": "2026-11-06",
+      "records": 2408,
+      "sha256": "cf301150fd529a59507ada3a271b6db547f47ef0066a1b067f8bd8ca6cb524fe"
+    },
+    {
+      "file": "raw_downloads/cfbd/games_2022.json",
+      "url": "https://api.collegefootballdata.com/games?year=2022&seasonType=regular",
+      "accessed": "2026-11-06",
+      "records": 3657,
+      "sha256": "2374d5b666b59afd52439938a3dfa69ce034d69a4f990b21e179e14edf6a7674"
+    },
+    {
+      "file": "raw_downloads/cfbd/games_2023.json",
+      "url": "https://api.collegefootballdata.com/games?year=2023&seasonType=regular",
+      "accessed": "2026-11-06",
+      "records": 3595,
+      "sha256": "07180465b0a2f20263cfce264dfb55fc6e8cf29809fac111f6fe2d2285ce6e2c"
+    },
+    {
+      "file": "raw_downloads/cfbd/games_2024.json",
+      "url": "https://api.collegefootballdata.com/games?year=2024&seasonType=regular",
+      "accessed": "2026-11-06",
+      "records": 3747,
+      "sha256": "061460d84a1213386ab055b9ecf94eb7e24915b3e1455d26a23fc9b94f7d649a"
+    },
+    {
+      "file": "raw_downloads/cfbd/games_2025.json",
+      "url": "https://api.collegefootballdata.com/games?year=2025&seasonType=regular",
+      "accessed": "2026-11-06",
+      "records": 3745,
+      "sha256": "d3088eaccee59219b78b5a50b158647ed33b221905d32cedd7f291618e6086fa"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "drafted_rows_sha256": "d03b4fac0b0a1605a0fa71acd98c9b48b0e30e7960e03c6db2d200357d13d68d",
+  "resolve_subset_sha256": "baca55bea673cb551f736fc82fc608c3a7f3210fd831cbe4812e2b2d08c6cc72",
+  "n_boot": 2000,
+  "seed": 20261102,
+  "code_sha256": "bfd4e80293de0b9d8e708162097bd02ab28affc000a7c2d607a658b72b095bec",
+  "snapshot_csv_sha256": "aa912c0cf0383a90aadf4016fda171f0497ad7d74ec260cbc4bb930189337dc7"
+}

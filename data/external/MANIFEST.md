@@ -1,0 +1,15 @@
+# External downloads manifest
+
+Written by src/build/01_fetch_external.py. Raw downloads live in data/external/raw_downloads/ (git-ignored; Sports Reference terms, see docs/logs/external_sources.md).
+
+| ID | File | URL | Access date | How | Full-file SHA-256 at access | Draft-subset SHA-256 (pinned) |
+|---|---|---|---|---|---|---|
+| X-01 | raw_downloads/draft_picks.csv | https://github.com/nflverse/nflverse-data/releases/download/draft_picks/draft_picks.csv | 2026-11-02 | downloaded manually in Phase 1; date = file modification time | cc35472c1b12b58ea9588e2174dfd92b3cd02cf6b4fc8d31cb9757a4ea3e5f9f | cc77966b34d2a90e47c606ee75a6e78e5eeb628f0980f6a2fd6ab197d34c4bc6 |
+
+The full-file checksum changes whenever nflverse refreshes career columns; the draft fields only require the draft-subset checksum (columns: season, round, pick, team, pfr_player_id, pfr_player_name, position, college) to match.
+
+Derived files shipped in the repository: draft_match_snapshot.csv (derived draft columns per source row next to the supplied year, name, school and position, no test results; replayed by step 04 when the download is missing or changed, D-025); data/reference/external_college_aliases.csv (12 external college spellings mapped to supplied school labels); client_band_coverage_snapshot.csv (external client-band pick counts per era x position group, no names or player values), written by src/analysis/13_fog_checks.py for check C13 and read when the download is missing (D-036); since Phase 5 also always read by src/analysis/24_allocation.py for the full_draft weight sensitivity (D-068: 2022-26 rows, the 8 position groups, specialists dropped; unmatched picks carry the C13_POSITION_MAP group); resolve_dispersion_snapshot.csv (dispersion per position x cohort cell, 2000-2019 classes, aggregates only), written by src/analysis/18_resolve_test.py for the Resolve test, with resolve_dispersion_snapshot_meta.json (fingerprint of its inputs), and read in replay mode, when the download is missing, or when its career columns changed (w_av and games 2000-2019, pinned as RESOLVE_SUBSET_SHA256 = baca55bea673cb551f736fc82fc608c3a7f3210fd831cbe4812e2b2d08c6cc72).
+
+X-06 (CollegeFootballData.com, since the Phase 5 gate, D-083): src/analysis/26_fall_calendar.py downloads teams, venues and the 2021-2025 regular-season games into raw_downloads/cfbd/ (git-ignored; CFBD terms section 5 forbid redistributing API data as a standalone dataset). URLs without the key, access date, record counts and SHA-256 per file are in cfbd_manifest.json. Without the key or the cache, step 26 replays its committed output tables and checks them against fall_calendar_snapshot_meta.json (fingerprints of code, crosswalk, list and constants, and each output SHA-256). Data provided by CollegeFootballData.com.
+
+`review_candidates_snapshot.csv`: the `source_row` values (22 rows, no other columns) of the step 04 review list of the build. Step 20 reads it when step 04 ran in replay mode and wrote no review list (added for the public copy, 2026-12-15).

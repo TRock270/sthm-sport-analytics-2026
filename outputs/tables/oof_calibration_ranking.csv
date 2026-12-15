@@ -1,0 +1,7 @@
+position_primary,rank_priority,fog_shrunk,auc,auc_repeat_mean,auc_harrell,rank_auc,in_top3_auc,spearman_auc_vs_priority,rank_auc_repeat_mean,in_top3_auc_repeat_mean,spearman_auc_repeat_mean_vs_priority,rank_auc_harrell,in_top3_auc_harrell,spearman_auc_harrell_vs_priority
+DL,1.0,0.771575,0.581726,0.57838,0.618009,1,True,0.942857,1,True,0.942857,1,True,0.942857
+RB,2.0,0.66846,0.663191,0.658426,0.668418,2,True,0.942857,2,True,0.942857,2,True,0.942857
+WR,3.0,0.653481,0.676968,0.669481,0.694197,3,True,0.942857,3,True,0.942857,3,True,0.942857
+OL,4.0,0.640231,0.687652,0.680943,0.712573,4,False,0.942857,4,False,0.942857,4,False,0.942857
+LB,5.0,0.589832,0.753996,0.745355,0.767195,6,False,0.942857,6,False,0.942857,6,False,0.942857
+DB,6.0,0.577701,0.733426,0.733366,0.739231,5,False,0.942857,5,False,0.942857,5,False,0.942857

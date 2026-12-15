@@ -1,0 +1,108 @@
+grid_item,variant,position_scheme,era,years,segment,outcome_field,metric,value,value_lo,value_hi,n,reading
+scheme,fine,fine,2022-2026,2022-2026,ALL,drafted,groups_left_out,2.0,,,27.0,"left out (fewer than 5 drafted or undrafted rows): DE, FB"
+scheme,fine,fine,2022-2026,2022-2026,ALL,drafted,sd_segment_auc_single_repeat,0.070682,0.092484,0.13978,1545.0,fails: no detectable spread (p = 0.8215; 4 of 1000 permutations unidentified)
+scheme,fine,fine,2022-2026,2022-2026,C,drafted,auc_minus_mean_of_others,-0.027159,-0.195373,0.139053,55.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,CB,drafted,auc_minus_mean_of_others,0.119076,0.034667,0.202392,184.0,not named as different (Holm p = 0.1079)
+scheme,fine,fine,2022-2026,2022-2026,DB_unspecified,drafted,auc_minus_mean_of_others,0.02317,-0.240304,0.242613,22.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,DT,drafted,auc_minus_mean_of_others,-0.139462,-0.261026,-0.017796,134.0,not named as different (Holm p = 0.2499)
+scheme,fine,fine,2022-2026,2022-2026,EDGE,drafted,auc_minus_mean_of_others,0.14078,0.041747,0.227458,149.0,different (Holm p = 0.0390)
+scheme,fine,fine,2022-2026,2022-2026,G,drafted,auc_minus_mean_of_others,-0.041314,-0.159612,0.083218,104.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,LB_unspecified,drafted,auc_minus_mean_of_others,0.117777,0.020551,0.204192,135.0,not named as different (Holm p = 0.2199)
+scheme,fine,fine,2022-2026,2022-2026,OT,drafted,auc_minus_mean_of_others,-0.000302,-0.120338,0.116289,126.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,QB,drafted,auc_minus_mean_of_others,-0.046822,-0.198078,0.094747,75.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,RB,drafted,auc_minus_mean_of_others,0.006054,-0.094053,0.103289,142.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,S,drafted,auc_minus_mean_of_others,-0.132458,-0.25467,-0.010217,91.0,not named as different (Holm p = 0.3508)
+scheme,fine,fine,2022-2026,2022-2026,TE,drafted,auc_minus_mean_of_others,-0.053672,-0.188664,0.074215,105.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,WR,drafted,auc_minus_mean_of_others,0.034331,-0.05254,0.119584,223.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,ALL,drafted,n_groups_named_different,1.0,,,13.0,1 of 13 groups named as different at Holm 0.05
+scheme,fine,fine,2022-2026,2022-2026,ALL,drafted_raw,sd_segment_auc_single_repeat,0.096609,0.090367,0.133618,1545.0,fails: no detectable spread (p = 0.3397; 0 of 1000 permutations unidentified)
+scheme,fine,fine,2022-2026,2022-2026,C,drafted_raw,auc_minus_mean_of_others,-0.065635,-0.234131,0.099206,55.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,CB,drafted_raw,auc_minus_mean_of_others,0.085773,-0.005157,0.172424,184.0,not named as different (Holm p = 0.5577)
+scheme,fine,fine,2022-2026,2022-2026,DB_unspecified,drafted_raw,auc_minus_mean_of_others,-0.058227,-0.321173,0.203596,22.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,DT,drafted_raw,auc_minus_mean_of_others,0.002854,-0.111825,0.111792,134.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,EDGE,drafted_raw,auc_minus_mean_of_others,0.138115,0.040881,0.235878,149.0,not named as different (Holm p = 0.0550)
+scheme,fine,fine,2022-2026,2022-2026,G,drafted_raw,auc_minus_mean_of_others,-0.1959,-0.310595,-0.078733,104.0,different (Holm p = 0.0360)
+scheme,fine,fine,2022-2026,2022-2026,LB_unspecified,drafted_raw,auc_minus_mean_of_others,0.155663,0.056428,0.248417,135.0,different (Holm p = 0.0130)
+scheme,fine,fine,2022-2026,2022-2026,OT,drafted_raw,auc_minus_mean_of_others,0.001158,-0.112276,0.112281,126.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,QB,drafted_raw,auc_minus_mean_of_others,0.04471,-0.100353,0.183524,75.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,RB,drafted_raw,auc_minus_mean_of_others,0.058512,-0.037685,0.154351,142.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,S,drafted_raw,auc_minus_mean_of_others,-0.179499,-0.311148,-0.035634,91.0,not named as different (Holm p = 0.1899)
+scheme,fine,fine,2022-2026,2022-2026,TE,drafted_raw,auc_minus_mean_of_others,-0.046037,-0.178159,0.086156,105.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,WR,drafted_raw,auc_minus_mean_of_others,0.058511,-0.028768,0.143763,223.0,not named as different (Holm p = 1.0000)
+scheme,fine,fine,2022-2026,2022-2026,ALL,drafted_raw,n_groups_named_different,2.0,,,13.0,2 of 13 groups named as different at Holm 0.05
+scheme,coarse,coarse,2022-2026,2022-2026,ALL,drafted,groups_left_out,0.0,,,0.0,left out (fewer than 5 drafted or undrafted rows): none
+scheme,coarse,coarse,2022-2026,2022-2026,ALL,drafted,sd_segment_auc_single_repeat,0.042253,0.056284,0.109632,1572.0,fails: no detectable spread (p = 0.6474; 0 of 1000 permutations unidentified)
+scheme,coarse,coarse,2022-2026,2022-2026,DB,drafted,auc_minus_mean_of_others,0.074757,0.005128,0.148904,297.0,not named as different (Holm p = 0.2099)
+scheme,coarse,coarse,2022-2026,2022-2026,FRONT7,drafted,auc_minus_mean_of_others,-0.00537,-0.075244,0.067784,443.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,OFF_SKILL,drafted,auc_minus_mean_of_others,0.002526,-0.073406,0.070089,472.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,OL,drafted,auc_minus_mean_of_others,0.01754,-0.064392,0.098631,285.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,QB,drafted,auc_minus_mean_of_others,-0.089453,-0.239813,0.054333,75.0,not named as different (Holm p = 0.9115)
+scheme,coarse,coarse,2022-2026,2022-2026,ALL,drafted,n_groups_named_different,0.0,,,5.0,0 of 5 groups named as different at Holm 0.05
+scheme,coarse,coarse,2022-2026,2022-2026,ALL,drafted_raw,sd_segment_auc_single_repeat,0.019455,0.054732,0.10329,1572.0,fails: no detectable spread (p = 0.9620; 0 of 1000 permutations unidentified)
+scheme,coarse,coarse,2022-2026,2022-2026,DB,drafted_raw,auc_minus_mean_of_others,0.00603,-0.074658,0.08415,297.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,FRONT7,drafted_raw,auc_minus_mean_of_others,0.00444,-0.065475,0.074615,443.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,OFF_SKILL,drafted_raw,auc_minus_mean_of_others,-0.003237,-0.071148,0.064445,472.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,OL,drafted_raw,auc_minus_mean_of_others,0.000208,-0.078848,0.077983,285.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,QB,drafted_raw,auc_minus_mean_of_others,-0.00744,-0.146528,0.136219,75.0,not named as different (Holm p = 1.0000)
+scheme,coarse,coarse,2022-2026,2022-2026,ALL,drafted_raw,n_groups_named_different,0.0,,,5.0,0 of 5 groups named as different at Holm 0.05
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,ALL,drafted,spearman_fog_shrunk_vs_primary,0.857143,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 1->2, RB 2->3, WR 7->7, TE 3->4, OL 6->6, DL 5->5, LB 4->1, DB 8->8"
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,ALL,drafted,top3_overlap_with_primary,2.0,,,128.0,"top 3 changes: LB, QB, RB (primary QB, RB, TE)"
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,DL,drafted,fog_shrunk,0.555383,0.503572,0.610351,992.0,rank 5 -> 5 of 8; primary fog_shrunk 0.551; 128 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,LB,drafted,fog_shrunk,0.578149,0.518289,0.641928,508.0,rank 4 -> 1 of 8; primary fog_shrunk 0.557; 128 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,ALL,drafted_raw,spearman_fog_shrunk_vs_primary,0.833333,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 2->2, RB 1->3, WR 7->7, TE 3->4, OL 6->6, DL 5->5, LB 4->1, DB 8->8"
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,ALL,drafted_raw,top3_overlap_with_primary,2.0,,,128.0,"top 3 changes: LB, QB, RB (primary QB, RB, TE)"
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,DL,drafted_raw,fog_shrunk,0.559445,0.513924,0.607349,992.0,rank 5 -> 5 of 8; primary fog_shrunk 0.554; 128 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2000-2016,2000-2016,LB,drafted_raw,fog_shrunk,0.570968,0.52007,0.624745,508.0,rank 4 -> 1 of 8; primary fog_shrunk 0.556; 128 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,ALL,drafted,spearman_fog_shrunk_vs_primary,1.0,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 1->1, RB 8->8, WR 6->6, TE 3->3, OL 2->2, DL 5->5, LB 4->4, DB 7->7"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,ALL,drafted,top3_overlap_with_primary,3.0,,,7.0,"same top 3: OL, QB, TE (primary OL, QB, TE)"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,DL,drafted,fog_shrunk,0.518092,0.463072,0.577193,293.0,rank 5 -> 5 of 8; primary fog_shrunk 0.514; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,LB,drafted,fog_shrunk,0.519504,0.462598,0.580767,187.0,rank 4 -> 4 of 8; primary fog_shrunk 0.515; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,ALL,drafted_raw,spearman_fog_shrunk_vs_primary,0.97619,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 2->2, RB 8->8, WR 6->6, TE 1->1, OL 3->3, DL 4->5, LB 5->4, DB 7->7"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,ALL,drafted_raw,top3_overlap_with_primary,3.0,,,7.0,"same top 3: OL, QB, TE (primary OL, QB, TE)"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,DL,drafted_raw,fog_shrunk,0.570685,0.501737,0.645028,293.0,rank 4 -> 5 of 8; primary fog_shrunk 0.583; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2021,LB,drafted_raw,fog_shrunk,0.571827,0.499439,0.650162,187.0,rank 5 -> 4 of 8; primary fog_shrunk 0.566; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,ALL,drafted,spearman_fog_shrunk_vs_primary,0.97619,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 1->1, RB 8->8, WR 3->3, TE 4->4, OL 2->2, DL 7->7, LB 6->5, DB 5->6"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,ALL,drafted,top3_overlap_with_primary,3.0,,,7.0,"same top 3: OL, QB, WR (primary OL, QB, WR)"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,DL,drafted,fog_shrunk,0.523898,0.412015,0.653656,223.0,rank 7 -> 7 of 8; primary fog_shrunk 0.519; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,LB,drafted,fog_shrunk,0.560398,0.437101,0.702834,140.0,rank 6 -> 5 of 8; primary fog_shrunk 0.533; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,ALL,drafted_raw,spearman_fog_shrunk_vs_primary,0.928571,,,8.0,"over the 8 eligible groups; ranks primary->variant: QB 1->1, RB 8->8, WR 3->3, TE 4->4, OL 2->2, DL 6->5, LB 7->6, DB 5->7"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,ALL,drafted_raw,top3_overlap_with_primary,3.0,,,7.0,"same top 3: OL, QB, WR (primary OL, QB, WR)"
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,DL,drafted_raw,fog_shrunk,0.578324,0.475656,0.693077,223.0,rank 6 -> 5 of 8; primary fog_shrunk 0.546; 7 rows moved LB -> DL
+edge_by_weight,edge_by_weight,primary,2017-2021,2017-2020,LB,drafted_raw,fog_shrunk,0.575071,0.467704,0.695891,140.0,rank 7 -> 6 of 8; primary fog_shrunk 0.544; 7 rows moved LB -> DL
+labels,labels_loose_flipped,primary,2022-2026,2022-2026,ALL,drafted,spearman_fog_shrunk_vs_primary,0.942857,,,6.0,"over the 6 eligible groups; ranks primary->variant: QB 3->3, RB 4->4, WR 5->6, TE 2->2, OL 6->5, DL 1->1, LB 7->7, DB 8->8"
+labels,labels_loose_flipped,primary,2022-2026,2022-2026,ALL,drafted,top3_overlap_with_primary,2.0,,,1.0,"top 3 changes: DL, OL, RB (primary DL, RB, WR)"
+labels,labels_loose_reverted,primary,2022-2026,2022-2026,ALL,drafted,spearman_fog_shrunk_vs_primary,1.0,,,6.0,"over the 6 eligible groups; ranks primary->variant: QB 3->3, RB 4->4, WR 5->5, TE 2->2, OL 6->6, DL 1->1, LB 7->7, DB 8->8"
+labels,labels_loose_reverted,primary,2022-2026,2022-2026,ALL,drafted,top3_overlap_with_primary,3.0,,,12.0,"same top 3: DL, RB, WR (primary DL, RB, WR)"
+labels,labels_verified_only,primary,2022-2026,2022-2026,ALL,drafted,spearman_fog_shrunk_vs_primary,1.0,,,6.0,"over the 6 eligible groups; ranks primary->variant: QB 3->3, RB 4->4, WR 5->5, TE 2->2, OL 6->6, DL 1->1, LB 7->7, DB 8->8"
+labels,labels_verified_only,primary,2022-2026,2022-2026,ALL,drafted,top3_overlap_with_primary,3.0,,,27.0,"same top 3: DL, RB, WR (primary DL, RB, WR)"
+labels,flips_to_leave_top3,primary,2022-2026,2022-2026,DL,drafted,n_flips,11.0,,,76.0,11 of 76 undrafted DL rows (14%) coded drafted remove all detectable spread between the groups (tau2 0.00065 at 10 flips -> 0); DL is never overtaken before that; refit at 11 flips: undefined (tau2 0.00000); out-of-fold scores held fixed during the search
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,QB,drafted,auc_mi_minus_primary,0.020583,-0.017153,0.069468,75.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,RB,drafted,auc_mi_minus_primary,0.002128,-0.027452,0.03383,144.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,WR,drafted,auc_mi_minus_primary,-0.001564,-0.023735,0.021523,223.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,TE,drafted,auc_mi_minus_primary,0.016788,-0.047641,0.089394,105.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,OL,drafted,auc_mi_minus_primary,0.009081,-0.01803,0.039782,285.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,DL,drafted,auc_mi_minus_primary,-0.001531,-0.043223,0.041864,308.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,LB,drafted,auc_mi_minus_primary,-0.015984,-0.050955,0.017982,135.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,DB,drafted,auc_mi_minus_primary,0.00406,-0.019452,0.027336,297.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2000-2016,2000-2016,ALL,drafted,auc_mi_minus_primary,-0.000834,-0.00291,0.001215,5354.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,multiple_imputation,primary,2017-2021,2017-2021,ALL,drafted,auc_mi_minus_primary,-0.003009,-0.008174,0.002179,1729.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted,auc_mi_minus_primary,-0.000556,-0.008739,0.007812,1572.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,QB,drafted_raw,auc_mi_minus_primary,0.029264,-0.029264,0.091973,75.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,RB,drafted_raw,auc_mi_minus_primary,-0.000595,-0.027579,0.027589,144.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,WR,drafted_raw,auc_mi_minus_primary,0.015023,-0.00034,0.031406,223.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,TE,drafted_raw,auc_mi_minus_primary,0.030822,-0.022699,0.089041,105.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,OL,drafted_raw,auc_mi_minus_primary,-0.016296,-0.043123,0.011062,285.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,DL,drafted_raw,auc_mi_minus_primary,-0.017984,-0.054147,0.016025,308.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,LB,drafted_raw,auc_mi_minus_primary,-0.021647,-0.052012,0.008235,135.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,DB,drafted_raw,auc_mi_minus_primary,0.014822,-0.002852,0.034464,297.0,paired out-of-fold-score bootstrap
+multiple_imputation,multiple_imputation,primary,2000-2016,2000-2016,ALL,drafted_raw,auc_mi_minus_primary,-0.000616,-0.002624,0.00145,5354.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,multiple_imputation,primary,2017-2021,2017-2021,ALL,drafted_raw,auc_mi_minus_primary,-0.002931,-0.008397,0.002753,1729.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted_raw,auc_mi_minus_primary,0.002536,-0.005044,0.010158,1572.0,pooled model with position dummies; paired bootstrap
+multiple_imputation,primary,primary,ALL,2000-2016 -> 2022-2026,ALL,drafted,era_change_pooled_auc,-0.039119,-0.071783,-0.006745,,"drop holds: interval below 0 [-0.072, -0.007]"
+multiple_imputation,multiple_imputation,primary,ALL,2000-2016 -> 2022-2026,ALL,drafted,era_change_pooled_auc,-0.038841,-0.070144,-0.006763,,"drop holds: interval below 0 [-0.070, -0.007]"
+multiple_imputation,primary,primary,ALL,2000-2016 -> 2022-2026,ALL,drafted_raw,era_change_pooled_auc,-0.094778,-0.126727,-0.064281,,"drop holds: interval below 0 [-0.127, -0.064]"
+multiple_imputation,multiple_imputation,primary,ALL,2000-2016 -> 2022-2026,ALL,drafted_raw,era_change_pooled_auc,-0.091625,-0.122928,-0.061333,,"drop holds: interval below 0 [-0.123, -0.061]"
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted,spearman_fog_shrunk_vs_primary,1.0,,,6.0,"over the 6 eligible groups; ranks primary->variant: QB 3->3, RB 4->4, WR 5->5, TE 2->2, OL 6->6, DL 1->1, LB 7->7, DB 8->8"
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted,top3_overlap_with_primary,3.0,,,0.0,"same top 3: DL, RB, WR (primary DL, RB, WR)"
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted_raw,spearman_fog_shrunk_vs_primary,0.964286,,,7.0,"over the 7 eligible groups; ranks primary->variant: QB 3->5, RB 5->4, WR 7->6, TE 2->2, OL 4->3, DL 1->1, LB 8->8, DB 6->7"
+multiple_imputation,multiple_imputation,primary,2022-2026,2022-2026,ALL,drafted_raw,top3_overlap_with_primary,3.0,,,0.0,"same top 3: DL, OL, TE (primary DL, OL, TE)"

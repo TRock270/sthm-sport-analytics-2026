@@ -1,0 +1,7 @@
+year,participants_all,school_years_all,share_in_multi_segment_school_years,listed_prospects,listed_school_years,listed_per_school_year,listed_missing_battery,listed_effective_cluster_size,listed_share_in_multi_segment_school_years,dl_participants,dt_participants,edge_participants,dl_band_picks,dt_band_picks,edge_band_picks,band_schools,schools_with_two_plus_band_picks,dl_participants_in_shared_school_years,dl_band_school_years_with_other_band_pick
+2022,315.0,106.0,0.847619,231.0,89.0,2.595506,96.0,4.272727,0.809524,52.0,22.0,30.0,14.0,4.0,10.0,14.0,0.0,24.0,7.0
+2023,307.0,98.0,0.882736,231.0,87.0,2.655172,83.0,3.943723,0.839827,63.0,19.0,44.0,15.0,5.0,10.0,14.0,1.0,29.0,6.0
+2024,315.0,92.0,0.87619,230.0,82.0,2.804878,82.0,5.078261,0.817391,55.0,24.0,31.0,15.0,7.0,8.0,13.0,2.0,29.0,10.0
+2025,325.0,88.0,0.886154,231.0,79.0,2.924051,116.0,4.852814,0.835498,74.0,40.0,34.0,18.0,8.0,10.0,15.0,3.0,51.0,8.0
+2026,310.0,76.0,0.9,230.0,71.0,3.239437,105.0,5.121739,0.826087,64.0,29.0,35.0,12.0,3.0,9.0,12.0,0.0,42.0,7.0
+mean 2022-2026,314.4,92.0,0.87854,230.6,81.6,2.843809,96.4,4.653853,0.825665,61.6,26.8,34.8,14.8,5.4,9.4,13.6,1.2,35.0,7.6

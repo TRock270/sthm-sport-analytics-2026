@@ -1,0 +1,33 @@
+# Python 3.12+ (tested with 3.12.10 and 3.14.7). Install into a virtual environment:
+#   python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# requirements-lock.txt pins the exact versions that produced the submitted outputs.
+
+# data
+pandas>=2.1
+numpy>=1.26
+openpyxl>=3.1
+pyarrow>=14
+requests>=2.31
+python-dotenv>=1.0  # reads the optional CollegeFootballData.com key (step 26)
+lxml>=5  # pandas.read_html in the A-04 Wikipedia check (src/validation/, not in run_all)
+
+# analysis
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+threadpoolctl>=3.1  # one OpenMP thread for the GBM ceiling check (step 19)
+
+# charts
+matplotlib>=3.8
+seaborn>=0.13
+
+# deliverables (slide counting by the rules-auditor, optional deck automation)
+python-pptx>=0.6.23
+
+# workflow
+pytest>=8
+black>=24  # optional, formatting only
+jupyterlab>=4  # optional, exploration only
+
+# optional external data access (nflverse); the pipeline can also read the release CSVs directly
+# nflreadpy

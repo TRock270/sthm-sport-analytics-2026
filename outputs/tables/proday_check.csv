@@ -1,0 +1,9 @@
+measure,n_population,n_sample,n_checked,n_yes,share,share_lo,share_hi,status
+public_report_found,78,40,40,23,0.575,0.421951,0.714906,complete
+any_missing_found,78,40,40,14,0.35,0.221345,0.504941,complete
+all_missing_found,78,40,40,7,0.175,0.087454,0.3195,complete
+forty_yd_dash_found,57,28,28,10,0.357143,0.207058,0.541697,complete
+vertical_jump_found,58,31,31,8,0.258065,0.137017,0.432461,complete
+broad_jump_found,64,34,34,8,0.235294,0.12437,0.399961,complete
+combine_number_found,78,40,40,0,0.0,0.0,0.087622,complete
+second_check_agreement,40,8,8,6,0.75,0.409275,0.928521,complete

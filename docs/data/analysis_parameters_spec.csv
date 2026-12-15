@@ -1,0 +1,10 @@
+parameter,definition,basis
+CLIENT_BAND_SLOTS,"Client band: the slots within each draft round that define 'picks in your range' (first and last slot, inclusive). Used for in_client_band and every client-band count.","Client profile 'contender that picks late in every round' (D-013); judgment"
+ALLOC_N_BASE,"Additional scout-days a year that the allocation splits across position groups and the pilot randomizes.","A-11 (about one scout's fall road season); judgment"
+ALLOC_R_BASE,"Diminishing-returns factor: each extra day in the same position group is worth this share of the one before (greedy allocation, step 24).","A-07; assumption, varied in the tornado (allocation_tornado.csv)"
+N_ALLOC_DRAWS,"Number of gamma-posterior draws of the group rates behind the 95% day intervals and the tier probabilities (step 24).","docs/methods/allocation_spec.md (uncertainty); simulation setting"
+BREAK_EVEN_SLOT_IN_ROUND,"The client's own pick within each round used to express a gain in draft slots and pick value (middle of CLIENT_BAND_SLOTS).","D-076, A-14; assumption"
+GBM_RHO_MIN,"Minimum Spearman correlation between the logistic and the gradient-boosting group ranking needed to call the ranking model-stable (pre-registered check V4).","D-047, method spec section 10.3; pre-registered threshold"
+PILOT_TESTS,"Tests of the pilot simulation as (alpha, sides). decision_rule: the signed rule's 80% interval, each bound a one-sided test at 0.10; conventional: two-sided 0.05 for comparison.","D-066, D-080, D-090 (label corrected); judgment"
+PILOT_TRAVEL_ONLY_CAP,"Cap on the share of the additional days that are travel-only days (implementation KPI K4), checked in December.","D-083, A-15; judgment"
+K3_TARGET,"Implementation KPI K3: share of listed prospects missing a common test that the club measures before the final board.","D-088; judgment"

@@ -1,0 +1,163 @@
+roster_year,fall_season,metric,mean,p05,p50,p95,draws
+2022,2021,days_used,100.0,100.0,100.0,100.0,200
+2022,2021,days_campus,79.55,76.0,80.0,83.0,200
+2022,2021,days_game,12.95,12.0,13.0,13.0,200
+2022,2021,days_film,0.15,0.0,0.0,1.0,200
+2022,2021,days_travel_only,7.35,4.0,7.0,11.0,200
+2022,2021,film_share,0.0015,0.0,0.0,0.01,200
+2022,2021,travel_only_share,0.0735,0.04,0.07,0.11,200
+2022,2021,share_planned_days_delivered_on_site,0.800307,0.768437,0.8013,0.829888,200
+2022,2021,share_planned_days_delivered_on_film,0.0015,0.0,0.0,0.01,200
+2022,2021,days_part_visit,17.82,14.0,18.0,22.0,200
+2022,2021,share_treated_school_years_with_campus_day,0.596836,0.522727,0.590909,0.674419,200
+2022,2021,share_treated_school_years_with_game,0.314089,0.266667,0.311111,0.363933,200
+2022,2021,share_treated_school_years_seen_on_site,0.692637,0.622222,0.688889,0.772727,200
+2022,2021,share_unseen_with_under_1_planned_day,0.629145,0.415833,0.636364,0.800625,200
+2022,2021,planned_days_left_at_end,19.819341,16.682483,19.662141,23.156251,200
+2022,2021,round_trip_flights,17.0,17.0,17.0,17.0,200
+2022,2021,miles_driven,4042.737506,2998.281698,3971.974621,5101.785064,200
+2022,2021,game_days_with_listed_control_team,4.215,1.95,4.0,7.0,200
+2022,2021,film_within_cap,1.0,1.0,1.0,1.0,200
+2022,2021,travel_only_within_cap,1.0,1.0,1.0,1.0,200
+2022,2021,treated_school_years,44.525,43.0,45.0,46.0,200
+2022,2021,treated_school_years_matched,0.988862,0.977273,1.0,1.0,200
+2022,2021,listed_school_years,89.0,89.0,89.0,89.0,200
+2022,2021,listed_school_years_matched_share,0.988764,0.988764,0.988764,0.988764,200
+2022,2021,listed_prospects_matched_share,0.995671,0.995671,0.995671,0.995671,200
+2022,2021,games_in_window_with_listed_team,770.0,770.0,770.0,770.0,200
+2022,2021,games_time_zone_from_longitude_share,0.027273,0.027273,0.027273,0.027273,200
+2023,2022,days_used,100.0,100.0,100.0,100.0,200
+2023,2022,days_campus,80.38,77.0,80.0,84.0,200
+2023,2022,days_game,12.93,12.0,13.0,13.0,200
+2023,2022,days_film,0.24,0.0,0.0,2.0,200
+2023,2022,days_travel_only,6.45,3.0,6.0,9.0,200
+2023,2022,film_share,0.0024,0.0,0.0,0.02,200
+2023,2022,travel_only_share,0.0645,0.03,0.06,0.09,200
+2023,2022,share_planned_days_delivered_on_site,0.802765,0.770466,0.802199,0.840668,200
+2023,2022,share_planned_days_delivered_on_film,0.0024,0.0,0.0,0.02,200
+2023,2022,days_part_visit,18.615,15.0,19.0,22.0,200
+2023,2022,share_treated_school_years_with_campus_day,0.622138,0.545455,0.613636,0.704545,200
+2023,2022,share_treated_school_years_with_game,0.329083,0.272727,0.325581,0.386364,200
+2023,2022,share_treated_school_years_seen_on_site,0.716208,0.636364,0.72093,0.795455,200
+2023,2022,share_unseen_with_under_1_planned_day,0.537002,0.307308,0.538462,0.727273,200
+2023,2022,planned_days_left_at_end,19.483497,15.851728,19.489798,22.736454,200
+2023,2022,round_trip_flights,17.0,17.0,17.0,17.0,200
+2023,2022,miles_driven,3687.178217,2959.701038,3677.381886,4533.732827,200
+2023,2022,game_days_with_listed_control_team,4.655,2.0,5.0,8.0,200
+2023,2022,film_within_cap,1.0,1.0,1.0,1.0,200
+2023,2022,travel_only_within_cap,1.0,1.0,1.0,1.0,200
+2023,2022,treated_school_years,43.565,43.0,44.0,44.0,200
+2023,2022,treated_school_years_matched,1.0,1.0,1.0,1.0,200
+2023,2022,listed_school_years,87.0,87.0,87.0,87.0,200
+2023,2022,listed_school_years_matched_share,1.0,1.0,1.0,1.0,200
+2023,2022,listed_prospects_matched_share,1.0,1.0,1.0,1.0,200
+2023,2022,games_in_window_with_listed_team,714.0,714.0,714.0,714.0,200
+2023,2022,games_time_zone_from_longitude_share,0.030812,0.030812,0.030812,0.030812,200
+2024,2023,days_used,100.0,100.0,100.0,100.0,200
+2024,2023,days_campus,79.805,77.0,80.0,82.0,200
+2024,2023,days_game,12.75,12.0,13.0,14.0,200
+2024,2023,days_film,0.085,0.0,0.0,1.0,200
+2024,2023,days_travel_only,7.36,5.0,7.0,10.0,200
+2024,2023,film_share,0.00085,0.0,0.0,0.01,200
+2024,2023,travel_only_share,0.0736,0.05,0.07,0.1,200
+2024,2023,share_planned_days_delivered_on_site,0.802961,0.772063,0.805195,0.835083,200
+2024,2023,share_planned_days_delivered_on_film,0.00085,0.0,0.0,0.01,200
+2024,2023,days_part_visit,15.575,12.0,15.5,19.0,200
+2024,2023,share_treated_school_years_with_campus_day,0.556465,0.487805,0.560976,0.634146,200
+2024,2023,share_treated_school_years_with_game,0.336868,0.285714,0.341463,0.4,200
+2024,2023,share_treated_school_years_seen_on_site,0.657291,0.585366,0.658537,0.731707,200
+2024,2023,share_unseen_with_under_1_planned_day,0.666321,0.470392,0.666667,0.857143,200
+2024,2023,planned_days_left_at_end,19.61887,16.413609,19.421841,22.788836,200
+2024,2023,round_trip_flights,17.0,17.0,17.0,17.0,200
+2024,2023,miles_driven,3351.548423,2445.686696,3298.72203,4370.094481,200
+2024,2023,game_days_with_listed_control_team,3.74,1.0,4.0,6.0,200
+2024,2023,film_within_cap,1.0,1.0,1.0,1.0,200
+2024,2023,travel_only_within_cap,1.0,1.0,1.0,1.0,200
+2024,2023,treated_school_years,41.06,40.0,41.0,42.0,200
+2024,2023,treated_school_years_matched,1.0,1.0,1.0,1.0,200
+2024,2023,listed_school_years,82.0,82.0,82.0,82.0,200
+2024,2023,listed_school_years_matched_share,1.0,1.0,1.0,1.0,200
+2024,2023,listed_prospects_matched_share,1.0,1.0,1.0,1.0,200
+2024,2023,games_in_window_with_listed_team,688.0,688.0,688.0,688.0,200
+2024,2023,games_time_zone_from_longitude_share,0.013081,0.013081,0.013081,0.013081,200
+2025,2024,days_used,100.0,100.0,100.0,100.0,200
+2025,2024,days_campus,78.83,75.95,79.0,83.0,200
+2025,2024,days_game,13.715,13.0,14.0,14.0,200
+2025,2024,days_film,0.66,0.0,0.0,3.0,200
+2025,2024,days_travel_only,6.795,4.0,7.0,10.0,200
+2025,2024,film_share,0.0066,0.0,0.0,0.03,200
+2025,2024,travel_only_share,0.06795,0.04,0.07,0.1,200
+2025,2024,share_planned_days_delivered_on_site,0.812732,0.78113,0.814087,0.841308,200
+2025,2024,share_planned_days_delivered_on_film,0.0066,0.0,0.0,0.03,200
+2025,2024,days_part_visit,15.18,12.0,15.0,19.0,200
+2025,2024,share_treated_school_years_with_campus_day,0.632244,0.55,0.641026,0.717949,200
+2025,2024,share_treated_school_years_with_game,0.363314,0.307692,0.358974,0.435897,200
+2025,2024,share_treated_school_years_seen_on_site,0.737436,0.666667,0.74359,0.8,200
+2025,2024,share_unseen_with_under_1_planned_day,0.685814,0.5,0.696154,0.889444,200
+2025,2024,planned_days_left_at_end,18.06677,15.223276,18.306845,20.80139,200
+2025,2024,round_trip_flights,18.0,18.0,18.0,18.0,200
+2025,2024,miles_driven,3379.482487,2542.009398,3407.621775,4093.210361,200
+2025,2024,game_days_with_listed_control_team,5.04,2.0,5.0,8.0,200
+2025,2024,film_within_cap,1.0,1.0,1.0,1.0,200
+2025,2024,travel_only_within_cap,1.0,1.0,1.0,1.0,200
+2025,2024,treated_school_years,39.475,39.0,39.0,40.0,200
+2025,2024,treated_school_years_matched,1.0,1.0,1.0,1.0,200
+2025,2024,listed_school_years,79.0,79.0,79.0,79.0,200
+2025,2024,listed_school_years_matched_share,1.0,1.0,1.0,1.0,200
+2025,2024,listed_prospects_matched_share,1.0,1.0,1.0,1.0,200
+2025,2024,games_in_window_with_listed_team,672.0,672.0,672.0,672.0,200
+2025,2024,games_time_zone_from_longitude_share,0.0,0.0,0.0,0.0,200
+2026,2025,days_used,100.0,100.0,100.0,100.0,200
+2026,2025,days_campus,79.105,76.0,79.0,82.0,200
+2026,2025,days_game,13.73,13.0,14.0,14.0,200
+2026,2025,days_film,0.35,0.0,0.0,2.05,200
+2026,2025,days_travel_only,6.815,4.0,7.0,10.0,200
+2026,2025,film_share,0.0035,0.0,0.0,0.0205,200
+2026,2025,travel_only_share,0.06815,0.04,0.07,0.1,200
+2026,2025,share_planned_days_delivered_on_site,0.818421,0.780503,0.819302,0.854068,200
+2026,2025,share_planned_days_delivered_on_film,0.0035,0.0,0.0,0.0205,200
+2026,2025,days_part_visit,12.74,10.0,13.0,16.0,200
+2026,2025,share_treated_school_years_with_campus_day,0.631172,0.555556,0.628571,0.695016,200
+2026,2025,share_treated_school_years_with_game,0.408765,0.342857,0.411765,0.47067,200
+2026,2025,share_treated_school_years_seen_on_site,0.735665,0.666667,0.735294,0.805556,200
+2026,2025,share_unseen_with_under_1_planned_day,0.535763,0.272727,0.545455,0.751389,200
+2026,2025,planned_days_left_at_end,17.807856,14.253574,17.830809,21.248074,200
+2026,2025,round_trip_flights,18.0,18.0,18.0,18.0,200
+2026,2025,miles_driven,2942.584064,2108.862011,2937.365468,3805.546622,200
+2026,2025,game_days_with_listed_control_team,4.46,2.0,4.0,7.05,200
+2026,2025,film_within_cap,1.0,1.0,1.0,1.0,200
+2026,2025,travel_only_within_cap,1.0,1.0,1.0,1.0,200
+2026,2025,treated_school_years,35.51,34.0,36.0,37.0,200
+2026,2025,treated_school_years_matched,1.0,1.0,1.0,1.0,200
+2026,2025,listed_school_years,71.0,71.0,71.0,71.0,200
+2026,2025,listed_school_years_matched_share,1.0,1.0,1.0,1.0,200
+2026,2025,listed_prospects_matched_share,1.0,1.0,1.0,1.0,200
+2026,2025,games_in_window_with_listed_team,588.0,588.0,588.0,588.0,200
+2026,2025,games_time_zone_from_longitude_share,0.0,0.0,0.0,0.0,200
+pooled 2022-2026,,days_used,100.0,100.0,100.0,100.0,1000
+pooled 2022-2026,,days_campus,79.534,76.0,80.0,83.0,1000
+pooled 2022-2026,,days_game,13.215,12.0,13.0,14.0,1000
+pooled 2022-2026,,days_film,0.297,0.0,0.0,2.0,1000
+pooled 2022-2026,,days_travel_only,6.954,4.0,7.0,10.0,1000
+pooled 2022-2026,,film_share,0.00297,0.0,0.0,0.02,1000
+pooled 2022-2026,,travel_only_share,0.06954,0.04,0.07,0.1,1000
+pooled 2022-2026,,share_planned_days_delivered_on_site,0.807437,0.772253,0.807665,0.842326,1000
+pooled 2022-2026,,share_planned_days_delivered_on_film,0.00297,0.0,0.0,0.02,1000
+pooled 2022-2026,,days_part_visit,15.986,11.0,16.0,21.0,1000
+pooled 2022-2026,,share_treated_school_years_with_campus_day,0.607771,0.512195,0.611111,0.697791,1000
+pooled 2022-2026,,share_treated_school_years_with_game,0.350424,0.27907,0.348837,0.435897,1000
+pooled 2022-2026,,share_treated_school_years_seen_on_site,0.707847,0.613636,0.707317,0.794901,1000
+pooled 2022-2026,,share_unseen_with_under_1_planned_day,0.610809,0.363636,0.625,0.833333,1000
+pooled 2022-2026,,planned_days_left_at_end,18.959267,15.486578,18.892904,22.542753,1000
+pooled 2022-2026,,round_trip_flights,17.4,17.0,17.0,18.0,1000
+pooled 2022-2026,,miles_driven,3480.706139,2438.901567,3453.805194,4569.656626,1000
+pooled 2022-2026,,game_days_with_listed_control_team,4.422,2.0,4.0,7.0,1000
+pooled 2022-2026,,film_within_cap,1.0,1.0,1.0,1.0,1000
+pooled 2022-2026,,travel_only_within_cap,1.0,1.0,1.0,1.0,1000
+pooled 2022-2026,,treated_school_years,40.827,35.0,41.0,45.0,1000
+pooled 2022-2026,,treated_school_years_matched,0.997772,0.977273,1.0,1.0,1000
+pooled 2022-2026,,listed_school_years,408.0,408.0,408.0,408.0,1000
+pooled 2022-2026,,listed_school_years_matched_share,0.997549,0.997549,0.997549,0.997549,1000
+pooled 2022-2026,,listed_prospects_matched_share,0.999133,0.999133,0.999133,0.999133,1000
+pooled 2022-2026,,games_in_window_with_listed_team,3432.0,3432.0,3432.0,3432.0,1000
+pooled 2022-2026,,games_time_zone_from_longitude_share,0.015152,0.015152,0.015152,0.015152,1000

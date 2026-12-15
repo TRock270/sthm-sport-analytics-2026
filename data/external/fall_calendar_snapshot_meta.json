@@ -1,0 +1,43 @@
+{
+  "code_sha256": "5a9ea495395b5691a2cdbf2419663da221ff637c11eb995a6c1aa675e2424b37",
+  "step25_code_sha256": "3d61aad8760f4fc5c5146f7eed42d9fe97d365816794f115c660bf662a8f9fbd",
+  "crosswalk_sha256": "db20970aae8d5979e3c9927c16b8c4ac8f7693d85f2fc12258177a6f5a4d2830",
+  "list_sha256": "12c5f2b3b41d0f23bfd303865c2a016fd4ee783d9ceeb470ef444a9f7e40a71f",
+  "constants": {
+    "ROUTE_DRAWS": 200,
+    "ROUTE_RADIUS_MILES": 250,
+    "ROUTE_DAYS_PER_WEEK": 6,
+    "FALL_WINDOW_START": [
+      8,
+      1
+    ],
+    "ALLOC_N_BASE": 100,
+    "PILOT_FILM_SHARE_CAP": 0.25,
+    "PILOT_TRAVEL_ONLY_CAP": 0.15,
+    "FALL_LONGITUDE_ZONES": [
+      [
+        -87.5,
+        "America/New_York"
+      ],
+      [
+        -101.0,
+        "America/Chicago"
+      ],
+      [
+        -114.5,
+        "America/Denver"
+      ],
+      [
+        -180.0,
+        "America/Los_Angeles"
+      ]
+    ],
+    "SEED_MODEL": 20261102,
+    "PRIORITY_ERA": "2022-2026",
+    "CFBD_SEASON_TYPE": "regular"
+  },
+  "outputs_sha256": {
+    "pilot_fall_calendar.csv": "a21ba890bf688342755ac81d3ff9295a13c57a3999edcdc24857f2395f0305b4",
+    "pilot_fall_calendar_example.csv": "f65dc5756fe434b616768449cfc138d729d141d35708a0ac3acbfe97949eb8d8"
+  }
+}

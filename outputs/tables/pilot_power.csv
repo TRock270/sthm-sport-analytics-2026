@@ -1,0 +1,97 @@
+pool_basis,pool_per_draft,dt_pool_per_draft,edge_pool_per_draft,drafts,rho,test,alpha,sides,power_target,contrast,n_treated,n_control,mde_sd,power_simulated,days_per_treated_dl,days_per_treated_dt,days_per_treated_edge,dose_below_floor
+2x client-band picks,30,11,19,1,0.0,conventional,0.05,2,0.8,main,14,16,1.062163,0.8105,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.0,conventional,0.05,2,0.8,dt_vs_edge,14,16,2.21235,0.80875,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.0,decision_rule,0.1,1,0.8,main,14,16,0.788715,0.79775,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,14,16,1.640117,0.80425,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.5,conventional,0.05,2,0.8,main,14,16,0.921102,0.789,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.5,conventional,0.05,2,0.8,dt_vs_edge,14,16,1.918976,0.77875,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.5,decision_rule,0.1,1,0.8,main,14,16,0.683434,0.78725,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,1,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,14,16,1.421321,0.78875,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.0,conventional,0.05,2,0.8,main,28,32,0.737261,0.8005,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.0,conventional,0.05,2,0.8,dt_vs_edge,28,32,1.53225,0.78825,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.0,decision_rule,0.1,1,0.8,main,28,32,0.553365,0.818,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,28,32,1.149655,0.80675,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.5,conventional,0.05,2,0.8,main,28,32,0.638678,0.7935,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.5,conventional,0.05,2,0.8,dt_vs_edge,28,32,1.327394,0.805,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.5,decision_rule,0.1,1,0.8,main,28,32,0.479289,0.7865,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,2,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,28,32,0.995766,0.78675,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.0,conventional,0.05,2,0.8,main,42,48,0.598501,0.79975,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.0,conventional,0.05,2,0.8,dt_vs_edge,42,48,1.243428,0.79225,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.0,decision_rule,0.1,1,0.8,main,42,48,0.450714,0.80375,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,42,48,0.936251,0.80125,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.5,conventional,0.05,2,0.8,main,42,48,0.518383,0.79825,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.5,conventional,0.05,2,0.8,dt_vs_edge,42,48,1.076985,0.78825,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.5,decision_rule,0.1,1,0.8,main,42,48,0.390351,0.80425,1.285714,2.2,0.777778,False
+2x client-band picks,30,11,19,3,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,42,48,0.810863,0.781,1.285714,2.2,0.777778,False
+3x client-band picks,44,16,28,1,0.0,conventional,0.05,2,0.8,main,22,22,0.864647,0.778,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.0,conventional,0.05,2,0.8,dt_vs_edge,22,22,1.799575,0.8035,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.0,decision_rule,0.1,1,0.8,main,22,22,0.646535,0.79925,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,22,22,1.344696,0.79475,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.5,conventional,0.05,2,0.8,main,22,22,0.749242,0.8,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.5,conventional,0.05,2,0.8,dt_vs_edge,22,22,1.559479,0.79725,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.5,decision_rule,0.1,1,0.8,main,22,22,0.560053,0.79175,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,1,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,22,22,1.164856,0.79175,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.0,conventional,0.05,2,0.8,main,44,44,0.604073,0.801,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.0,conventional,0.05,2,0.8,dt_vs_edge,44,44,1.256091,0.78825,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.0,decision_rule,0.1,1,0.8,main,44,44,0.454843,0.79725,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,44,44,0.945638,0.801,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.5,conventional,0.05,2,0.8,main,44,44,0.523213,0.8045,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.5,conventional,0.05,2,0.8,dt_vs_edge,44,44,1.087959,0.803,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.5,decision_rule,0.1,1,0.8,main,44,44,0.393928,0.7965,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,2,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,44,44,0.818995,0.80425,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.0,conventional,0.05,2,0.8,main,66,66,0.491333,0.80025,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.0,conventional,0.05,2,0.8,dt_vs_edge,66,66,1.021504,0.802,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.0,decision_rule,0.1,1,0.8,main,66,66,0.370771,0.803,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,66,66,0.770799,0.80925,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.5,conventional,0.05,2,0.8,main,66,66,0.425531,0.7905,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.5,conventional,0.05,2,0.8,dt_vs_edge,66,66,0.884701,0.7865,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.5,decision_rule,0.1,1,0.8,main,66,66,0.321105,0.79875,0.818182,1.375,0.5,False
+3x client-band picks,44,16,28,3,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,66,66,0.667549,0.78925,0.818182,1.375,0.5,False
+4x client-band picks,59,22,37,1,0.0,conventional,0.05,2,0.8,main,29,30,0.742157,0.8125,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.0,conventional,0.05,2,0.8,dt_vs_edge,29,30,1.535702,0.815,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.0,decision_rule,0.1,1,0.8,main,29,30,0.556944,0.79575,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,29,30,1.152031,0.7895,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.5,conventional,0.05,2,0.8,main,29,30,0.642926,0.78925,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.5,conventional,0.05,2,0.8,dt_vs_edge,29,30,1.3304,0.7975,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.5,decision_rule,0.1,1,0.8,main,29,30,0.482391,0.80175,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,1,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,29,30,0.997829,0.7905,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.0,conventional,0.05,2,0.8,main,58,60,0.520207,0.78475,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.0,conventional,0.05,2,0.8,dt_vs_edge,58,60,1.075913,0.7945,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.0,decision_rule,0.1,1,0.8,main,58,60,0.392357,0.803,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,58,60,0.811419,0.80725,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.5,conventional,0.05,2,0.8,main,58,60,0.450546,0.7945,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.5,conventional,0.05,2,0.8,dt_vs_edge,58,60,0.931838,0.79625,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.5,decision_rule,0.1,1,0.8,main,58,60,0.339802,0.796,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,2,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,58,60,0.702732,0.80325,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.0,conventional,0.05,2,0.8,main,87,90,0.423549,0.80575,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.0,conventional,0.05,2,0.8,dt_vs_edge,87,90,0.875928,0.802,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.0,decision_rule,0.1,1,0.8,main,87,90,0.319973,0.79675,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,87,90,0.661701,0.7965,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.5,conventional,0.05,2,0.8,main,87,90,0.366816,0.8085,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.5,conventional,0.05,2,0.8,dt_vs_edge,87,90,0.7586,0.80225,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.5,decision_rule,0.1,1,0.8,main,87,90,0.277109,0.792,0.62069,1.0,0.388889,True
+4x client-band picks,59,22,37,3,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,87,90,0.573058,0.8085,0.62069,1.0,0.388889,True
+all DL participants (data ceiling),62,23,39,1,0.0,conventional,0.05,2,0.8,main,30,32,0.723625,0.804,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.0,conventional,0.05,2,0.8,dt_vs_edge,30,32,1.499135,0.80075,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.0,decision_rule,0.1,1,0.8,main,30,32,0.543308,0.81275,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,30,32,1.125203,0.7965,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.5,conventional,0.05,2,0.8,main,30,32,0.626852,0.79525,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.5,conventional,0.05,2,0.8,dt_vs_edge,30,32,1.298678,0.78675,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.5,decision_rule,0.1,1,0.8,main,30,32,0.470574,0.78425,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,1,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,30,32,0.974578,0.789,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.0,conventional,0.05,2,0.8,main,60,64,0.507447,0.81125,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.0,conventional,0.05,2,0.8,dt_vs_edge,60,64,1.050823,0.804,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.0,decision_rule,0.1,1,0.8,main,60,64,0.382824,0.79525,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,60,64,0.792692,0.79025,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.5,conventional,0.05,2,0.8,main,60,64,0.439491,0.8,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.5,conventional,0.05,2,0.8,dt_vs_edge,60,64,0.910102,0.78325,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.5,decision_rule,0.1,1,0.8,main,60,64,0.331544,0.78475,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,2,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,60,64,0.686511,0.79375,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.0,conventional,0.05,2,0.8,main,90,96,0.413219,0.795,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.0,conventional,0.05,2,0.8,dt_vs_edge,90,96,0.85563,0.78925,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.0,decision_rule,0.1,1,0.8,main,90,96,0.312217,0.8005,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.0,decision_rule,0.1,1,0.8,dt_vs_edge,90,96,0.64647,0.79375,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.5,conventional,0.05,2,0.8,main,90,96,0.357868,0.8035,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.5,conventional,0.05,2,0.8,dt_vs_edge,90,96,0.741019,0.793,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.5,decision_rule,0.1,1,0.8,main,90,96,0.270391,0.79775,0.6,1.0,0.368421,True
+all DL participants (data ceiling),62,23,39,3,0.5,decision_rule,0.1,1,0.8,dt_vs_edge,90,96,0.559867,0.79575,0.6,1.0,0.368421,True

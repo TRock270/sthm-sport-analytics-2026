@@ -1,0 +1,17 @@
+group,positions,sample,outcome_field,n,n_drafted,n_undrafted,flag_small,estimated,auc,auc_lo,auc_hi,reading
+QB,QB,complete_case,drafted,13,3,10,True,False,,,,not estimated: fewer rows in the smaller class than CV folds
+QB,QB,complete_case,drafted_raw,13,3,10,True,False,,,,not estimated: fewer rows in the smaller class than CV folds
+QB,QB,all_rows,drafted,477,294,183,False,True,0.691963,0.643746,0.738061,consistent with Doyle et al. (point estimate below 0.75)
+QB,QB,all_rows,drafted_raw,477,291,186,False,True,0.689354,0.638041,0.737817,consistent with Doyle et al. (point estimate below 0.75)
+SK,WR+RB+DB,complete_case,drafted,1407,900,507,False,True,0.757114,0.731314,0.783201,above the published bound
+SK,WR+RB+DB,complete_case,drafted_raw,1407,880,527,False,True,0.734848,0.706517,0.760659,consistent with Doyle et al. (point estimate below 0.75)
+SK,WR+RB+DB,all_rows,drafted,3768,2460,1308,False,True,0.755614,0.738949,0.771631,above the published bound
+SK,WR+RB+DB,all_rows,drafted_raw,3768,2387,1381,False,True,0.738991,0.722386,0.755179,consistent with Doyle et al. (point estimate below 0.75)
+BIG,OL+DL,complete_case,drafted,1379,984,395,False,True,0.743151,0.713261,0.771149,consistent with Doyle et al. (point estimate below 0.75)
+BIG,OL+DL,complete_case,drafted_raw,1379,958,421,False,True,0.731153,0.702655,0.758097,consistent with Doyle et al. (point estimate below 0.75)
+BIG,OL+DL,all_rows,drafted,2933,2079,854,False,True,0.711408,0.690486,0.731465,consistent with Doyle et al. (point estimate below 0.75)
+BIG,OL+DL,all_rows,drafted_raw,2933,1991,942,False,True,0.698127,0.678165,0.717896,consistent with Doyle et al. (point estimate below 0.75)
+MID,LB+TE,complete_case,drafted,677,472,205,False,True,0.746993,0.710875,0.785021,consistent with Doyle et al. (point estimate below 0.75)
+MID,LB+TE,complete_case,drafted_raw,677,467,210,False,True,0.748955,0.711286,0.787561,consistent with Doyle et al. (point estimate below 0.75)
+MID,LB+TE,all_rows,drafted,1477,1007,470,False,True,0.727951,0.700961,0.753809,consistent with Doyle et al. (point estimate below 0.75)
+MID,LB+TE,all_rows,drafted_raw,1477,990,487,False,True,0.716651,0.688484,0.743819,consistent with Doyle et al. (point estimate below 0.75)

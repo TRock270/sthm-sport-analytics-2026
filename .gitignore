@@ -1,0 +1,42 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# secrets (API keys, e.g. CFBD_KEY)
+.env
+.env.*
+
+# intermediate data is always rebuilt by run_all.py
+data/interim/*
+!data/interim/.gitkeep
+
+# third-party raw downloads that may not be redistributed; fetch scripts rebuild them
+data/external/raw_downloads/
+
+# Office lock files
+~$*
+
+# personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# supplied competition dataset and the player-level dataset built from it are not redistributed;
+# place NFL_Combine_Since_2000.xlsx in data/raw/ to rebuild (see README)
+data/raw/*.xlsx
+data/processed/*
+!data/processed/.gitkeep

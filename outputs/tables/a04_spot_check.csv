@@ -1,0 +1,8 @@
+stratum,n_population,n_checked,n_errors,error_share,error_share_lo,error_share_hi,n_school_flag,n_tom_checked,n_tom_disagree
+T2,158,15,0,0.0,0.0,0.203883,0,3,0
+T3,21,8,0,0.0,0.0,0.324408,0,2,0
+T4_signed,21,6,0,0.0,0.0,0.390334,3,2,0
+dl_top_undrafted,3,3,0,0.0,0.0,0.561497,0,1,0
+undrafted_copy,8,8,0,0.0,0.0,0.324408,0,2,0
+all_recoded_unweighted,208,37,0,0.0,0.0,0.094058,3,9,0
+all_recoded_weighted_bound,208,37,0,0.0,0.0,0.239512,3,9,0

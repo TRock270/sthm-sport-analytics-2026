@@ -1,0 +1,6 @@
+variant,reading,outcome_field,dispersion_sample,percentile_within,bootstrap,n_cells,n_dispersion,coef_fog,se_hc3,df_resid,p_one_sided_hc3,boot_share_positive,coef_boot_lo,coef_boot_hi,boot_unidentified,null_percentile,null_p_one_sided,null_p95,meets_pass_rule,decides_pass
+primary,pre-registered,drafted,"all drafted, no NFL game = 0 (A-09)",position x cohort,cells iid,32,4257,0.140586,0.229305,20,0.273362,0.7225,-0.408161,0.60953,0,0.809,0.191,0.237367,False,True
+played_only,pre-registered,drafted,drafted with an NFL game,position x cohort,cells iid,32,3918,0.021172,0.242912,20,0.465706,0.4965,-0.636869,0.521867,0,0.549,0.451,0.261691,False,False
+raw_field,pre-registered (S-RAW),drafted_raw,"drafted in both fields, no NFL game = 0 (A-09)",position x cohort,cells iid,32,4214,-0.000743,0.198757,20,0.501472,0.477,-0.468777,0.490177,0,0.509,0.491,0.232092,False,False
+year_percentile,reading sensitivity (D-044),drafted,"all drafted, no NFL game = 0 (A-09)",position x year,cells iid,32,4257,0.142154,0.249831,20,0.287845,0.6935,-0.508572,0.6261,0,0.806,0.194,0.258171,False,False
+primary_stratified_bootstrap,reading sensitivity (D-044),drafted,"all drafted, no NFL game = 0 (A-09)",position x cohort,cells within position group,32,4257,0.140586,0.229305,20,0.273362,0.759,-0.261941,0.570095,0,0.809,0.191,0.237367,False,False

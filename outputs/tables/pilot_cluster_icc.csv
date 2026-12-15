@@ -1,0 +1,5 @@
+population,era,n_prospects,n_school_years,mean_school_year_size,estimator,icc
+all participants,2022-2026,1572,460,3.417391,anova,-0.061981
+all participants,2022-2026,1572,460,3.417391,reml_fixed_position_year,0.035628
+simulated list,2022-2026,1153,408,2.82598,anova,-0.060686
+simulated list,2022-2026,1153,408,2.82598,reml_fixed_position_year,0.038123

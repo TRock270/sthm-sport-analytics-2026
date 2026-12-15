@@ -1,0 +1,3 @@
+outcome_field,era,n_segments,spearman_fog_m2_gbm,n_gbm_exceeds_m2_hi,segments_exceeding,model_stable,decides_rule,era_from,era_to,era_change_m2,era_change_m2_lo,era_change_m2_hi,era_change_gbm,era_change_gbm_lo,era_change_gbm_hi
+drafted,2022-2026,8,0.428571,0,,False,True,2000-2016,2022-2026,-0.039119,-0.071783,-0.006745,-0.054638,-0.086229,-0.021743
+drafted_raw,2022-2026,8,0.357143,0,,False,False,2000-2016,2022-2026,-0.094778,-0.126727,-0.064281,-0.110401,-0.142364,-0.080521

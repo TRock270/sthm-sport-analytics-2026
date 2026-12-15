@@ -1,0 +1,226 @@
+slide,displayed,table,column,filter,rounding,expression,note
+S1,100,config,ALLOC_N_BASE,,d,,additional scout-days a year (A-11)
+S1,96,pilot_pool.csv,listed_missing_battery,year == 'mean 2022-2026',.0f,,"listed prospects per draft missing a common test, mean of the 2022-26 rosters (96.4)"
+S1,82,pilot_pool.csv,listed_missing_battery,year != 'mean 2022-2026',.0f,v.min(),
+S1,116,pilot_pool.csv,listed_missing_battery,year != 'mean 2022-2026',.0f,v.max(),
+S1,31,takers_share.csv,client_band_picks_without_battery,level == 'era' and key == '2022-2026',.0f,v / 5,154 client-band picks without the battery over five drafts
+S1,"44,400",allocation_budget.csv,cost_total,staffing == 'reassigned' and level == 'high' and n_days == 100,",.0f",,
+S1,"45,700",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'low' and n_days == 100,",.0f",,
+S1,"94,400",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'high' and n_days == 100,",.0f",,
+S1,1.91,pilot_cluster_oc.csv,expected_drafts_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.2f,,
+S1,"94,000",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'high' and n_days == 100,",.0f","round(v, -3)","spoken, fixed-term scout (D-090)"
+S1,"25,700",allocation_budget.csv,cost_total,staffing == 'reassigned' and level == 'low' and n_days == 100,",.0f",,
+S1,"46,000",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'low' and n_days == 100,",.0f","round(v, -3)","spoken, fixed-term scout (D-090)"
+S2,"8,968",data/processed/nfl_combine_analysis_ready.csv,,,",d",len(d),rows of the analysis-ready file = raw records
+S2,20,config,CLIENT_BAND_SLOTS,,d,v[0],
+S2,32,config,CLIENT_BAND_SLOTS,,d,v[1],
+S2,"9,000",data/processed/nfl_combine_analysis_ready.csv,,,",d","round(len(d), -3)","spoken as 'almost 9,000'"
+S3,195,recode_log.csv,rows_affected,rule_id == 'D-N_to_Y',d,,
+S3,8,recode_log.csv,rows_affected,rule_id == 'D-Y_to_N',d,,
+S3,11,recode_log.csv,rows_affected,rule_id == 'F-NAME-MERGE-COPY',d,,
+S3,5,recode_log.csv,rows_affected,rule_id == 'X-ANY',d,,
+S3,6.5,draft_reconciliation_by_year.csv,difference_pts,year == 2021,.1f,,
+S3,10.0,draft_reconciliation_by_year.csv,difference_pts,year == 2023,.1f,,
+S3,11.7,draft_reconciliation_by_year.csv,difference_pts,year == 2026,.1f,,
+S3,12,draft_reconciliation_by_year.csv,difference_pts,,.0f,v.max(),said as 'up to 12 points'
+S3,37,a04_spot_check.csv,n_checked,stratum == 'all_recoded_unweighted',d,,
+S3,0,a04_spot_check.csv,n_errors,stratum == 'all_recoded_unweighted',d,,
+S3,9%,a04_spot_check.csv,error_share_hi,stratum == 'all_recoded_unweighted',.0%,,
+S3,24%,a04_spot_check.csv,error_share_hi,stratum == 'all_recoded_weighted_bound',.0%,,
+S3,317,draft_reconciliation_by_year.csv,n_rows,,d,v.min(),fewest records in a year
+S3,464,draft_reconciliation_by_year.csv,n_rows,,d,v.max(),most records in a year
+S3,1,recode_log.csv,rows_affected,rule_id == 'X-DUPLICATE',d,,
+S3,4,recode_log.csv,rows_affected,rule_id == 'X-IMPLAUSIBLE-BODY',d,,
+S4,22.2%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2000-2016',.1%,,
+S4,20.0,takers_share.csv,band_share_lo,level == 'era' and key == '2000-2016',.1f,v * 100,
+S4,24.6,takers_share.csv,band_share_hi,level == 'era' and key == '2000-2016',.1f,v * 100,
+S4,"1,292",takers_share.csv,client_band_picks,level == 'era' and key == '2000-2016',",d",,
+S4,23.6%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2017-2021',.1%,,
+S4,19.7,takers_share.csv,band_share_lo,level == 'era' and key == '2017-2021',.1f,v * 100,
+S4,28.1,takers_share.csv,band_share_hi,level == 'era' and key == '2017-2021',.1f,v * 100,
+S4,385,takers_share.csv,client_band_picks,level == 'era' and key == '2017-2021',",d",,
+S4,38.5%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2022-2026',.1%,,
+S4,33.9,takers_share.csv,band_share_lo,level == 'era' and key == '2022-2026',.1f,v * 100,
+S4,43.4,takers_share.csv,band_share_hi,level == 'era' and key == '2022-2026',.1f,v * 100,
+S4,400,takers_share.csv,client_band_picks,level == 'era' and key == '2022-2026',",d",,
+S4,0.618,takers_split.csv,auc,period == '2022-2026' and subgroup == 'without_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,0.571,takers_split.csv,auc_lo,period == '2022-2026' and subgroup == 'without_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,0.662,takers_split.csv,auc_hi,period == '2022-2026' and subgroup == 'without_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,681,takers_split.csv,n,period == '2022-2026' and subgroup == 'without_battery' and model == 'M2' and outcome_field == 'drafted',d,,
+S4,0.745,takers_split.csv,auc,period == '2022-2026' and subgroup == 'with_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,0.708,takers_split.csv,auc_lo,period == '2022-2026' and subgroup == 'with_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,0.782,takers_split.csv,auc_hi,period == '2022-2026' and subgroup == 'with_battery' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S4,891,takers_split.csv,n,period == '2022-2026' and subgroup == 'with_battery' and model == 'M2' and outcome_field == 'drafted',d,,
+S4,38,takers_share.csv,band_share_without_battery,level == 'era' and key == '2022-2026',.0f,v * 100,spoken '38 percent'
+S4,7,proday_check.csv,n_yes,measure == 'all_missing_found',d,,status complete (D-086; second check 2026-11-07)
+S4,17.5%,proday_check.csv,share,measure == 'all_missing_found',.1%,,
+S4,8.7,proday_check.csv,share_lo,measure == 'all_missing_found',.1f,v * 100,
+S4,31.9,proday_check.csv,share_hi,measure == 'all_missing_found',.1f,v * 100,
+S4,14,proday_check.csv,n_yes,measure == 'any_missing_found',d,,status complete (D-086; second check 2026-11-07)
+S4,35.0%,proday_check.csv,share,measure == 'any_missing_found',.1%,,
+S4,22.1,proday_check.csv,share_lo,measure == 'any_missing_found',.1f,v * 100,
+S4,50.5,proday_check.csv,share_hi,measure == 'any_missing_found',.1f,v * 100,
+S4,40,proday_check.csv,n_checked,measure == 'all_missing_found',d,,
+S4,31,takers_share.csv,client_band_picks_without_battery,level == 'era' and key == '2022-2026',.0f,v / 5,
+S4,0.48,takers_split.csv,,period == '2022-2026' and model == 'M2' and outcome_field == 'drafted',.2f,"(d.query(""subgroup == 'without_battery'"")['auc'].item() - 0.5) / (d.query(""subgroup == 'with_battery'"")['auc'].item() - 0.5)",distance above a coin flip without vs with the three common tests
+S5,38.5%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2022-2026',.1%,,
+S5,23.6%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2017-2021',.1%,,
+S5,22.2%,takers_share.csv,band_share_without_battery,level == 'era' and key == '2000-2016',.1%,,
+S5,-0.039,takers_split_change.csv,auc_diff,period_from == '2000-2016' and period_to == '2022-2026' and subgroup == 'all' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S5,-0.072,takers_split_change.csv,auc_diff_lo,period_from == '2000-2016' and period_to == '2022-2026' and subgroup == 'all' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S5,-0.007,takers_split_change.csv,auc_diff_hi,period_from == '2000-2016' and period_to == '2022-2026' and subgroup == 'all' and model == 'M2' and outcome_field == 'drafted',.3f,,
+S5,two,takers_split_change.csv,auc_diff_hi,period_to == '2022-2026' and subgroup == 'all' and model == 'M2' and outcome_field == 'drafted',word,(v > 0).sum(),baselines whose interval includes 0
+S5,five,takers_split_change.csv,auc_diff_hi,period_to == '2022-2026' and subgroup == 'all' and model == 'M2' and outcome_field == 'drafted',word,len(v),baseline periods
+S5,-0.034,fog_era_change.csv,auc_diff,scope == 'pooled' and model == 'MC' and outcome_field == 'drafted' and era_from == '2000-2016' and era_to == '2022-2026',.3f,,common battery only (MC)
+S5,-0.066,fog_era_change.csv,auc_diff_lo,scope == 'pooled' and model == 'MC' and outcome_field == 'drafted' and era_from == '2000-2016' and era_to == '2022-2026',.3f,,
+S5,-0.002,fog_era_change.csv,auc_diff_hi,scope == 'pooled' and model == 'MC' and outcome_field == 'drafted' and era_from == '2000-2016' and era_to == '2022-2026',.3f,,
+S5,-0.055,gbm_ceiling_summary.csv,era_change_gbm,outcome_field == 'drafted',.3f,,
+S5,-0.086,gbm_ceiling_summary.csv,era_change_gbm_lo,outcome_field == 'drafted',.3f,,
+S5,-0.022,gbm_ceiling_summary.csv,era_change_gbm_hi,outcome_field == 'drafted',.3f,,
+S5,0.052,fog_checks.csv,value,check_id == 'C10' and outcome_field == 'drafted' and metric == 'sd_segment_auc_single_repeat',.3f,,
+S5,0.106,fog_checks.csv,value_hi,check_id == 'C10' and outcome_field == 'drafted' and metric == 'sd_segment_auc_single_repeat',.3f,,
+S5,35,backtest_rules.csv,fog_percentile_in_random,backtest == 'primary' and outcome_field == 'drafted',.0f,v * 100,shown as '35th percentile'
+S5,20,backtest_rules.csv,random_n_sets,backtest == 'primary' and outcome_field == 'drafted',d,,
+S5,0.43,gbm_ceiling_summary.csv,spearman_fog_m2_gbm,outcome_field == 'drafted',.2f,,
+S5,0.70,config,GBM_RHO_MIN,,.2f,,
+S5,13,allocation_rule_check.csv,tornado_row,tornado_row != 0 and can_change_top3 == True,d,v.nunique(),settings that can move the top three
+S5,10,allocation_rule_check.csv,,tornado_row != 0 and can_change_top3 == True,d,d.drop_duplicates('tornado_row')['top3_same_as_baseline_greedy'].sum(),"of those, same top three"
+S5,400,takers_share.csv,client_band_picks,level == 'era' and key == '2022-2026',",d",,
+S5,385,takers_share.csv,client_band_picks,level == 'era' and key == '2017-2021',",d",,
+S5,"1,292",takers_share.csv,client_band_picks,level == 'era' and key == '2000-2016',",d",,speaker notes
+S6,19,allocation.csv,days,is_baseline == True and position_primary == 'OL',d,,OL baseline days
+S6,16,allocation.csv,days_lo,is_baseline == True and position_primary == 'OL',.0f,,OL 95% posterior interval
+S6,21,allocation.csv,days_hi,is_baseline == True and position_primary == 'OL',.0f,,OL 95% posterior interval
+S6,18,allocation.csv,days,is_baseline == True and position_primary == 'DB',d,,DB baseline days
+S6,17,allocation.csv,days_lo,is_baseline == True and position_primary == 'DB',.0f,,DB 95% posterior interval
+S6,21,allocation.csv,days_hi,is_baseline == True and position_primary == 'DB',.0f,,DB 95% posterior interval
+S6,18,allocation.csv,days,is_baseline == True and position_primary == 'DL',d,,DL baseline days
+S6,16,allocation.csv,days_lo,is_baseline == True and position_primary == 'DL',.0f,,DL 95% posterior interval
+S6,20,allocation.csv,days_hi,is_baseline == True and position_primary == 'DL',.0f,,DL 95% posterior interval
+S6,15,allocation.csv,days,is_baseline == True and position_primary == 'WR',d,,WR baseline days
+S6,13,allocation.csv,days_lo,is_baseline == True and position_primary == 'WR',.0f,,WR 95% posterior interval
+S6,17,allocation.csv,days_hi,is_baseline == True and position_primary == 'WR',.0f,,WR 95% posterior interval
+S6,12,allocation.csv,days,is_baseline == True and position_primary == 'RB',d,,RB baseline days
+S6,9,allocation.csv,days_lo,is_baseline == True and position_primary == 'RB',.0f,,RB 95% posterior interval
+S6,14,allocation.csv,days_hi,is_baseline == True and position_primary == 'RB',.0f,,RB 95% posterior interval
+S6,9,allocation.csv,days,is_baseline == True and position_primary == 'TE',d,,TE baseline days
+S6,6,allocation.csv,days_lo,is_baseline == True and position_primary == 'TE',.0f,,TE 95% posterior interval
+S6,12,allocation.csv,days_hi,is_baseline == True and position_primary == 'TE',.0f,,TE 95% posterior interval
+S6,9,allocation.csv,days,is_baseline == True and position_primary == 'LB',d,,LB baseline days
+S6,6,allocation.csv,days_lo,is_baseline == True and position_primary == 'LB',.0f,,LB 95% posterior interval
+S6,12,allocation.csv,days_hi,is_baseline == True and position_primary == 'LB',.0f,,LB 95% posterior interval
+S6,0,allocation.csv,days,is_baseline == True and position_primary == 'QB',d,,QB baseline days
+S6,90%,config,ALLOC_R_BASE,,.0%,,r = 0.9 (A-07)
+S6,13,allocation_rule_check.csv,tornado_row,tornado_row != 0 and can_change_top3 == True,d,v.nunique(),
+S6,10,allocation_rule_check.csv,,tornado_row != 0 and can_change_top3 == True,d,d.drop_duplicates('tornado_row')['top3_same_as_baseline_greedy'].sum(),
+S6,12,allocation_tornado.csv,tornado_row,tornado_row != 0,d,v.nunique() - t('allocation_rule_check.csv').query('can_change_top3 == True')['tornado_row'].nunique(),alternative settings that cannot move the top three by construction
+S6,49,allocation.csv,,,d,d.drop_duplicates('scenario')['days_tie_3rd_4th'].sum(),
+S6,96,allocation.csv,scenario,,d,v.nunique(),
+S6,46,allocation.csv,,weight_era == '2017-2021',d,d.drop_duplicates('scenario')['days_tie_3rd_4th'].sum(),
+S6,3,allocation.csv,,weight_era == '2022-2026',d,d.drop_duplicates('scenario')['days_tie_3rd_4th'].sum(),
+S6,48,allocation.csv,scenario,weight_era == '2022-2026',d,v.nunique(),
+S6,0.7,allocation.csv,r,weight_era == '2022-2026' and days_tie_3rd_4th == True,.1f,v.unique().item(),every 2022-26 tie is at r = 0.7
+S6,96.4%,priority_tiers.csv,p_below_floor,outcome_field == 'drafted' and era == '2022-2026' and position_primary == 'QB',.1%,,
+S6,"2,000",config,N_ALLOC_DRAWS,,",d",,
+S6,2.1,priority_tiers.csv,,outcome_field == 'drafted' and era == '2022-2026',.1f,(d['client_band_share'] - d['participant_share']).abs().max() * 100,largest gap to the participant mix
+S6,400,priority_tiers.csv,client_band_picks,outcome_field == 'drafted' and era == '2022-2026',d,v.sum(),picks in the client band behind the 2.1 points
+S6,"1,572",priority_tiers.csv,participants,outcome_field == 'drafted' and era == '2022-2026',",d",v.sum(),recorded participants behind the 2.1 points
+S7,231,pilot_cluster_oc.csv,listed_per_draft,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,d,,
+S7,82,pilot_cluster_oc.csv,school_years_per_draft,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.0f,,81.6
+S7,41,pilot_cluster_oc.csv,school_years_per_draft,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.0f,v / 2,half of the listed school-years
+S7,2.45,pilot_cluster_oc.csv,days_per_treated_school_year,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.2f,,
+S7,0.87,pilot_cluster_oc.csv,days_per_treated_prospect,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.2f,,
+S7,88%,pilot_pool.csv,share_in_multi_segment_school_years,year == 'mean 2022-2026',.0%,,
+S7,100,config,ALLOC_N_BASE,,d,,
+S7,3.1,pilot_cluster_segments.csv,days_per_treated_prospect,,.1f,2 * v[d.position_primary == 'OL'].item() + v[d.position_primary == 'DB'].item() + v[d.position_primary == 'DL'].item(),"example school-year with two OL, one DB and one DL: sum of the group averages"
+S7,0.73,pilot_cluster_segments.csv,days_per_treated_prospect,,.2f,v.min(),"lowest group average (DB, checked 2026-11-07)"
+S7,1.10,pilot_cluster_segments.csv,days_per_treated_prospect,,.2f,v.max(),"highest group average (RB, checked 2026-11-07)"
+S7,85%,pilot_pool.csv,share_in_multi_segment_school_years,year != 'mean 2022-2026',.0%,v.min(),
+S7,90%,pilot_pool.csv,share_in_multi_segment_school_years,year != 'mean 2022-2026',.0%,v.max(),
+S7,314,pilot_pool.csv,participants_all,year == 'mean 2022-2026',.0f,,"participants a year, mean 2022-26"
+S8,"4,200",pilot_cluster_oc.csv,n_pilots,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,",d",,
+S8,0.05,pilot_cluster_oc.csv,icc,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.2f,,
+S8,12.2%,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.1%,,true gain 0 SD
+S8,49.9%,pilot_cluster_oc.csv,p_end_after_1_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.1%,,
+S8,1.91,pilot_cluster_oc.csv,expected_drafts_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.2f,,
+S8,69.5%,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.15,.1%,,true gain 0.15 SD
+S8,15.2%,pilot_cluster_oc.csv,p_end_after_1_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.15,.1%,,
+S8,2.14,pilot_cluster_oc.csv,expected_drafts_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.15,.2f,,
+S8,94.0%,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.25,.1%,,true gain 0.25 SD
+S8,4.0%,pilot_cluster_oc.csv,p_end_after_1_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.25,.1%,,
+S8,2.05,pilot_cluster_oc.csv,expected_drafts_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.25,.2f,,
+S8,12,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0,.0f,v * 100,spoken
+S8,70,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.15,.0f,np.ceil(v * 100),spoken as 'almost 70 percent' (69.5%)
+S8,94,pilot_cluster_oc.csv,p_expand_total_fut0,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.25,.0f,v * 100,spoken
+S8,1,allocation_break_even.csv,slots_later_round1,curve == 'flat' and effect_sd == 0.15 and outcome_sd_log == 0.30,.0f,,A-14 outcome SD 0.30
+S8,6,allocation_break_even.csv,slots_later_round4,curve == 'flat' and effect_sd == 0.15 and outcome_sd_log == 0.30,.0f,,
+S8,26,config,BREAK_EVEN_SLOT_IN_ROUND,,d,,
+S8,"94,400",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'high' and n_days == 100,",.0f",,"wrong keep, fixed-term scout (D-090)"
+S8,"169,400",allocation_budget.csv,cost_total,staffing == 'hired_full_role' and level == 'high' and n_days == 100,",.0f",,"wrong keep, full role after a pass (D-084, D-090)"
+S8,80%,config,PILOT_TESTS,,.0%,1 - v['decision_rule'][0] * 2,"80% interval of the decision rule, each bound a one-sided test at 0.10 (label corrected, D-090)"
+S8,0.15,pilot_cluster_oc.csv,effect_sd,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.15,.2f,,true gain in SD of the read
+S8,0.25,pilot_cluster_oc.csv,effect_sd,icc == 0.05 and rho == 0 and zero_share == 0 and effect_sd == 0.25,.2f,,
+S8,122,config,BREAK_EVEN_SLOT_IN_ROUND,,d,3 * 32 + v,the club's round-4 pick in a 32-team draft
+S8,"94,000",allocation_budget.csv,cost_total,staffing == 'hired' and level == 'high' and n_days == 100,",.0f","round(v, -3)","spoken, fixed-term scout (D-090)"
+S8,0.11,allocation_break_even.csv,gain_in_late_first_picks,curve == 'flat' and effect_sd == 0.15 and outcome_sd_log == 0.30,.2f,,upper bound under A-14
+S8,0.06,allocation_break_even.csv,gain_in_late_first_picks,effect_sd == 0.15,.2f,v.min(),"both curves, outcome SD 0.15 to 0.50"
+S8,0.18,allocation_break_even.csv,gain_in_late_first_picks,effect_sd == 0.15,.2f,v.max(),"both curves, outcome SD 0.15 to 0.50"
+S10,81%,pilot_fall_calendar.csv,mean,roster_year == 'pooled 2022-2026' and metric == 'share_planned_days_delivered_on_site',.0%,,
+S10,77%,pilot_fall_calendar.csv,p05,roster_year == 'pooled 2022-2026' and metric == 'share_planned_days_delivered_on_site',.0%,,
+S10,84%,pilot_fall_calendar.csv,p95,roster_year == 'pooled 2022-2026' and metric == 'share_planned_days_delivered_on_site',.0%,,
+S10,29%,pilot_fall_calendar.csv,mean,roster_year == 'pooled 2022-2026' and metric == 'share_treated_school_years_seen_on_site',.0%,1 - v,treated school-years with no on-site day
+S10,15%,config,PILOT_TRAVEL_ONLY_CAP,,.0%,,
+S10,100,config,ALLOC_N_BASE,,d,,
+S10,21%,pilot_fall_calendar.csv,p95,roster_year == 'pooled 2022-2026' and metric == 'share_treated_school_years_seen_on_site',.0%,1 - v,"no on-site day, low end across route draws"
+S10,39%,pilot_fall_calendar.csv,p05,roster_year == 'pooled 2022-2026' and metric == 'share_treated_school_years_seen_on_site',.0%,1 - v,"no on-site day, high end across route draws"
+S10,257,allocation_budget.csv,cost_per_day,staffing == 'reassigned' and level == 'low' and n_days == 100,d,,extra spring trip day (P5)
+S10,444,allocation_budget.csv,cost_per_day,staffing == 'reassigned' and level == 'high' and n_days == 100,d,,extra spring trip day (P5)
+S1,154,takers_share.csv,client_band_picks_without_battery,level == 'era' and key == '2022-2026',d,,"client-band picks without the battery, 2022-26"
+S8,0.6,allocation_break_even.csv,slots_later_round1,effect_sd == 0.15,.1f,v.min(),"0.15 SD in slots at the club's round 1 pick, lowest assumed spread"
+S8,2.0,allocation_break_even.csv,slots_later_round1,effect_sd == 0.15,.1f,v.max(),"0.15 SD in slots at the club's round 1 pick, highest assumed spread"
+S8,2.8,allocation_break_even.csv,slots_later_round4,effect_sd == 0.15,.1f,v.min(),"0.15 SD in slots at the club's round 4 pick, lowest assumed spread"
+S8,9.5,allocation_break_even.csv,slots_later_round4,effect_sd == 0.15,.1f,v.max(),"0.15 SD in slots at the club's round 4 pick, highest assumed spread"
+S8,1,pilot_cluster_oc.csv,p_expand_total_se,icc == 0.05 and rho == 0 and zero_share == 0,d,np.ceil(v.max() * 100),Monte Carlo SE of the keep share is under this many points (max 0.77)
+S6,28,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'OL',d,,"OL client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,81,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'OL',d,,OL client-band picks 2022-26
+S6,35%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'OL',.0%,,
+S6,25,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'OL',.0f,v * 100,OL 95% Wilson
+S6,45,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'OL',.0f,v * 100,OL 95% Wilson
+S6,26,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'DB',d,,"DB client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,81,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'DB',d,,DB client-band picks 2022-26
+S6,32%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'DB',.0%,,
+S6,23,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'DB',.0f,v * 100,DB 95% Wilson
+S6,43,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'DB',.0f,v * 100,DB 95% Wilson
+S6,34,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'DL',d,,"DL client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,74,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'DL',d,,DL client-band picks 2022-26
+S6,46%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'DL',.0%,,
+S6,35,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'DL',.0f,v * 100,DL 95% Wilson
+S6,57,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'DL',.0f,v * 100,DL 95% Wilson
+S6,18,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'WR',d,,"WR client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,55,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'WR',d,,WR client-band picks 2022-26
+S6,33%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'WR',.0%,,
+S6,22,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'WR',.0f,v * 100,WR 95% Wilson
+S6,46,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'WR',.0f,v * 100,WR 95% Wilson
+S6,11,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'RB',d,,"RB client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,37,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'RB',d,,RB client-band picks 2022-26
+S6,30%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'RB',.0%,,
+S6,17,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'RB',.0f,v * 100,RB 95% Wilson
+S6,46,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'RB',.0f,v * 100,RB 95% Wilson
+S6,13,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'TE',d,,"TE client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,29,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'TE',d,,TE client-band picks 2022-26
+S6,45%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'TE',.0%,,
+S6,28,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'TE',.0f,v * 100,TE 95% Wilson
+S6,62,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'TE',.0f,v * 100,TE 95% Wilson
+S6,15,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'LB',d,,"LB client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,29,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'LB',d,,LB client-band picks 2022-26
+S6,52%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'LB',.0%,,
+S6,34,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'LB',.0f,v * 100,LB 95% Wilson
+S6,69,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'LB',.0f,v * 100,LB 95% Wilson
+S6,9,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'QB',d,,"QB client-band picks missing a common test, 2022-26 (post hoc, D-038)"
+S6,14,takers_share.csv,client_band_picks,level == 'position_2022-2026' and key == 'QB',d,,QB client-band picks 2022-26
+S6,64%,takers_share.csv,band_share_without_battery,level == 'position_2022-2026' and key == 'QB',.0%,,
+S6,39,takers_share.csv,band_share_lo,level == 'position_2022-2026' and key == 'QB',.0f,v * 100,QB 95% Wilson
+S6,84,takers_share.csv,band_share_hi,level == 'position_2022-2026' and key == 'QB',.0f,v * 100,QB 95% Wilson
+S6,7,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'DL',.0f,v / 5,"DL picks missing a common test per year (6.8), notes only"
+S6,6,takers_share.csv,client_band_picks_without_battery,level == 'position_2022-2026' and key == 'OL',.0f,v / 5,"OL per year (5.6), notes only"
+S4,78,proday_check.csv,n_population,measure == 'all_missing_found',d,,flagged 2025-26 client-band picks the random 40 were drawn from (D-086)

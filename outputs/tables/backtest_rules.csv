@@ -1,0 +1,7 @@
+backtest,outcome_field,train_years,test_era,n_train,n_test,tau,n_eligible,fog_top,volume_top,topk_overlap_fog_volume,score_fog,score_volume,score_uniform,random_n_sets,random_mean,random_p95,fog_percentile_in_random,fog_passes,placebo_pass_rate,fog_rank_persistence,persistence_lo,persistence_hi,selection_score_mean,selection_score_lo,selection_score_hi,selection_modal_top
+primary,drafted,2017-2021,2022-2026,1729,1572,0.659777,6,"DL, LB, OL","DB, DL, WR",1,0.39473,0.345427,0.500207,20,0.426385,0.512874,0.35,False,0.0,0.238095,-0.560653,0.807323,0.429915,0.321933,0.511929,"OL, RB, WR"
+primary,drafted_raw,2017-2021,2022-2026,1729,1572,0.63475,6,"DL, LB, OL","DB, DL, OL",2,0.377723,0.312865,0.494534,20,0.421284,0.506482,0.25,False,0.0,0.619048,-0.151895,0.921668,,,,
+secondary,drafted,2000-2016,2017-2021,5354,1729,0.706758,6,"DL, LB, RB","DB, DL, OL",1,0.301727,0.293828,0.350934,20,0.307094,0.390386,0.45,False,0.0,0.357143,-0.464419,0.848325,,,,
+secondary,drafted_raw,2000-2016,2017-2021,5354,1729,0.700847,6,"DL, LB, RB","DB, DL, OL",1,0.29999,0.292032,0.362991,20,0.320391,0.417267,0.45,False,0.0,0.214286,-0.577617,0.798405,,,,
+primary_without_2021,drafted,2017-2020,2022-2026,1294,1572,0.697695,6,"DB, OL, WR","DB, DL, OL",2,0.488066,0.351129,0.495625,20,0.437105,0.525591,0.85,False,0.007,-0.071429,-0.738917,0.666816,,,,
+primary_without_2021,drafted_raw,2017-2020,2022-2026,1294,1572,0.687921,6,"DB, OL, WR","DB, DL, OL",2,0.486449,0.354082,0.496432,20,0.435719,0.521428,0.85,False,0.018,0.238095,-0.560653,0.807323,,,,

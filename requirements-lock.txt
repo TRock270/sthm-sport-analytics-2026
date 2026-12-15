@@ -1,0 +1,15 @@
+# Exact versions that produced the submitted outputs (run_all.py with Python 3.14.7).
+# The deck and summary builds (python-pptx) and the tests also ran under Python 3.12.10.
+pandas==3.0.5
+numpy==2.4.6
+scipy==1.18.0
+statsmodels==0.14.6
+scikit-learn==1.9.0
+threadpoolctl==3.5.0
+matplotlib==3.11.0
+openpyxl==3.1.5
+pyarrow==23.0.1
+requests==2.34.2
+python-dotenv==1.2.2
+python-pptx==1.0.2
+pytest==9.0.3

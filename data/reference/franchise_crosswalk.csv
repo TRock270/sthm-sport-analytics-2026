@@ -1,0 +1,38 @@
+team_raw,nflverse_team,first_draft_year,last_draft_year,franchise_current,franchise_abbr,note
+Arizona Cardinals,ARI,2000,2026,Arizona Cardinals,ARI,
+Atlanta Falcons,ATL,2000,2026,Atlanta Falcons,ATL,
+Baltimore Ravens,BAL,2000,2026,Baltimore Ravens,BAL,
+Buffalo Bills,BUF,2000,2026,Buffalo Bills,BUF,
+Carolina Panthers,CAR,2000,2026,Carolina Panthers,CAR,
+Chicago Bears,CHI,2000,2026,Chicago Bears,CHI,
+Cincinnati Bengals,CIN,2000,2026,Cincinnati Bengals,CIN,
+Cleveland Browns,CLE,2000,2026,Cleveland Browns,CLE,
+Dallas Cowboys,DAL,2000,2026,Dallas Cowboys,DAL,
+Denver Broncos,DEN,2000,2026,Denver Broncos,DEN,
+Detroit Lions,DET,2000,2026,Detroit Lions,DET,
+Green Bay Packers,GNB,2000,2026,Green Bay Packers,GB,
+Houston Texans,HOU,2002,2026,Houston Texans,HOU,"Expansion franchise; first draft 2002 (no 2000-2001 rows, correct)"
+Indianapolis Colts,IND,2000,2026,Indianapolis Colts,IND,
+Jacksonville Jaguars,JAX,2000,2026,Jacksonville Jaguars,JAX,
+Kansas City Chiefs,KAN,2000,2026,Kansas City Chiefs,KC,
+Las Vegas Raiders,LVR,2020,2026,Las Vegas Raiders,LV,
+Los Angeles Chargers,LAC,2017,2026,Los Angeles Chargers,LAC,
+Los Angeles Rams,LAR,2016,2026,Los Angeles Rams,LAR,
+Miami Dolphins,MIA,2000,2026,Miami Dolphins,MIA,
+Minnesota Vikings,MIN,2000,2026,Minnesota Vikings,MIN,
+New England Patriots,NWE,2000,2026,New England Patriots,NE,
+New Orleans Saints,NOR,2000,2026,New Orleans Saints,NO,
+New York Giants,NYG,2000,2026,New York Giants,NYG,
+New York Jets,NYJ,2000,2026,New York Jets,NYJ,
+Oakland Raiders,OAK,2000,2019,Las Vegas Raiders,LV,Relocated to Las Vegas Jan-2020; label used 2000-2019
+Philadelphia Eagles,PHI,2000,2026,Philadelphia Eagles,PHI,
+Pittsburgh Steelers,PIT,2000,2026,Pittsburgh Steelers,PIT,
+San Diego Chargers,SDG,2000,2016,Los Angeles Chargers,LAC,Relocated Jan-2017; label used 2000-2016
+San Francisco 49ers,SFO,2000,2026,San Francisco 49ers,SF,
+Seattle Seahawks,SEA,2000,2026,Seattle Seahawks,SEA,
+St. Louis Rams,STL,2000,2015,Los Angeles Rams,LAR,Relocated Jan-2016; label used 2000-2015
+Tampa Bay Buccaneers,TAM,2000,2026,Tampa Bay Buccaneers,TB,
+Tennessee Titans,TEN,2000,2026,Tennessee Titans,TEN,
+Washington Commanders,WAS,2022,2026,Washington Commanders,WAS,
+Washington Football Team,WAS,2020,2021,Washington Commanders,WAS,"Interim name of the 2020 and 2021 seasons. The supplied file uses it for the 2020 and 2021 drafts; the April 2020 draft took place under the name Washington Redskins (name retired July 13, 2020; interim name announced July 23, 2020). Source labeling kept; franchise_current is unaffected"
+Washington Redskins,WAS,2000,2019,Washington Commanders,WAS,Renamed Jul-2020; label used 2000-2019

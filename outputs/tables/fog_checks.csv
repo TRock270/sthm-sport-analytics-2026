@@ -1,0 +1,612 @@
+check_id,competing_explanation,era,position_primary,outcome_field,variant,metric,value,value_lo,value_hi,n,n_drafted,n_undrafted,rank_primary,rank_variant,reading
+C1,"fog differences are body type, not tests",2000-2016,DB,drafted,primary,delta_auc_tests,0.277572,0.231375,0.326497,972.0,690.0,282.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,DB,drafted,primary,fog_incremental,0.449119,0.381276,0.520007,972.0,690.0,282.0,,,reported
+C2,fog is only the participation pattern,2000-2016,DB,drafted,primary,auc_m2_minus_md,0.295246,0.248283,0.342402,972.0,690.0,282.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,DB,drafted,primary,auc_md,0.478456,,,972.0,690.0,282.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,DL,drafted,primary,delta_auc_tests,0.166469,0.120308,0.21591,864.0,628.0,236.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,DL,drafted,primary,fog_incremental,0.624863,0.538651,0.714301,864.0,628.0,236.0,,,reported
+C2,fog is only the participation pattern,2000-2016,DL,drafted,primary,auc_m2_minus_md,0.208892,0.154797,0.262999,864.0,628.0,236.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,DL,drafted,primary,auc_md,0.513822,,,864.0,628.0,236.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,LB,drafted,primary,delta_auc_tests,0.15126,0.096703,0.211221,636.0,455.0,181.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,LB,drafted,primary,fog_incremental,0.654644,0.550195,0.765569,636.0,455.0,181.0,,,reported
+C2,fog is only the participation pattern,2000-2016,LB,drafted,primary,auc_m2_minus_md,0.230988,0.167945,0.294622,636.0,455.0,181.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,LB,drafted,primary,auc_md,0.48229,,,636.0,455.0,181.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,OL,drafted,primary,delta_auc_tests,0.186316,0.139278,0.233698,917.0,616.0,301.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,OL,drafted,primary,fog_incremental,0.595077,0.517252,0.681685,917.0,616.0,301.0,,,reported
+C2,fog is only the participation pattern,2000-2016,OL,drafted,primary,auc_m2_minus_md,0.215658,0.170249,0.262743,917.0,616.0,301.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,OL,drafted,primary,auc_md,0.51053,,,917.0,616.0,301.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,QB,drafted,primary,delta_auc_tests,0.054202,0.001826,0.105951,316.0,189.0,127.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,QB,drafted,primary,fog_incremental,0.852193,0.721757,0.994517,316.0,189.0,127.0,,,reported
+C2,fog is only the participation pattern,2000-2016,QB,drafted,primary,auc_m2_minus_md,0.146565,0.077446,0.220149,316.0,189.0,127.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,QB,drafted,primary,auc_md,0.540932,,,316.0,189.0,127.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,RB,drafted,primary,delta_auc_tests,0.178754,0.120204,0.236361,592.0,351.0,241.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,RB,drafted,primary,fog_incremental,0.621597,0.529108,0.73026,592.0,351.0,241.0,,,reported
+C2,fog is only the participation pattern,2000-2016,RB,drafted,primary,auc_m2_minus_md,0.256475,0.195253,0.312358,592.0,351.0,241.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,RB,drafted,primary,auc_md,0.449888,,,592.0,351.0,241.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,TE,drafted,primary,delta_auc_tests,0.230313,0.135681,0.321639,300.0,201.0,99.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,TE,drafted,primary,fog_incremental,0.567478,0.437211,0.719991,300.0,201.0,99.0,,,reported
+C2,fog is only the participation pattern,2000-2016,TE,drafted,primary,auc_m2_minus_md,0.340193,0.256524,0.424458,300.0,201.0,99.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,TE,drafted,primary,auc_md,0.357631,,,300.0,201.0,99.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,WR,drafted,primary,delta_auc_tests,0.229751,0.177318,0.280913,757.0,478.0,279.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2000-2016,WR,drafted,primary,fog_incremental,0.525909,0.448325,0.61239,757.0,478.0,279.0,,,reported
+C2,fog is only the participation pattern,2000-2016,WR,drafted,primary,auc_m2_minus_md,0.233061,0.18688,0.2823,757.0,478.0,279.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2000-2016,WR,drafted,primary,auc_md,0.512076,,,757.0,478.0,279.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,DB,drafted,primary,delta_auc_tests,0.160812,0.089073,0.231539,352.0,232.0,120.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,DB,drafted,primary,fog_incremental,0.591365,0.46158,0.740947,352.0,232.0,120.0,,,reported
+C2,fog is only the participation pattern,2017-2021,DB,drafted,primary,auc_m2_minus_md,0.247719,0.18092,0.31545,352.0,232.0,120.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,DB,drafted,primary,auc_md,0.519558,,,352.0,232.0,120.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,DL,drafted,primary,delta_auc_tests,0.118561,0.042991,0.188845,286.0,209.0,77.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,DL,drafted,primary,fog_incremental,0.677594,0.535141,0.869963,286.0,209.0,77.0,,,reported
+C2,fog is only the participation pattern,2017-2021,DL,drafted,primary,auc_m2_minus_md,0.33207,0.237925,0.421303,286.0,209.0,77.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,DL,drafted,primary,auc_md,0.418753,,,286.0,209.0,77.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,LB,drafted,primary,delta_auc_tests,0.188683,0.094678,0.27677,194.0,119.0,75.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,LB,drafted,primary,fog_incremental,0.568537,0.416076,0.753338,194.0,119.0,75.0,,,reported
+C2,fog is only the participation pattern,2017-2021,LB,drafted,primary,auc_m2_minus_md,0.277759,0.168625,0.381403,194.0,119.0,75.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,LB,drafted,primary,auc_md,0.473613,,,194.0,119.0,75.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,OL,drafted,primary,delta_auc_tests,0.236582,0.147767,0.332221,273.0,177.0,96.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,OL,drafted,primary,fog_incremental,0.554719,0.426649,0.696306,273.0,177.0,96.0,,,reported
+C2,fog is only the participation pattern,2017-2021,OL,drafted,primary,auc_m2_minus_md,0.294227,0.208154,0.381069,273.0,177.0,96.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,OL,drafted,primary,auc_md,0.411046,,,273.0,177.0,96.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,QB,drafted,primary,delta_auc_tests,0.174774,0.029977,0.32015,86.0,52.0,34.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,QB,drafted,primary,fog_incremental,0.679461,0.466155,0.932482,86.0,52.0,34.0,,,reported
+C2,fog is only the participation pattern,2017-2021,QB,drafted,primary,auc_m2_minus_md,0.114536,-0.030034,0.261333,86.0,52.0,34.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,QB,drafted,primary,auc_md,0.514989,,,86.0,52.0,34.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,RB,drafted,primary,delta_auc_tests,0.374851,0.262679,0.485532,165.0,93.0,72.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,RB,drafted,primary,fog_incremental,0.343104,0.22781,0.488963,165.0,93.0,72.0,,,reported
+C2,fog is only the participation pattern,2017-2021,RB,drafted,primary,auc_m2_minus_md,0.355884,0.252976,0.459838,165.0,93.0,72.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,RB,drafted,primary,auc_md,0.448327,,,165.0,93.0,72.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,TE,drafted,primary,delta_auc_tests,0.095238,-0.028214,0.217592,107.0,65.0,42.0,,,tests add little
+C1,"fog differences are body type, not tests",2017-2021,TE,drafted,primary,fog_incremental,0.77193,0.539961,1.0,107.0,65.0,42.0,,,reported
+C2,fog is only the participation pattern,2017-2021,TE,drafted,primary,auc_m2_minus_md,0.206227,0.080577,0.339212,107.0,65.0,42.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,TE,drafted,primary,auc_md,0.471429,,,107.0,65.0,42.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,WR,drafted,primary,delta_auc_tests,0.236658,0.151275,0.321142,266.0,148.0,118.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2017-2021,WR,drafted,primary,fog_incremental,0.508444,0.386906,0.653104,266.0,148.0,118.0,,,reported
+C2,fog is only the participation pattern,2017-2021,WR,drafted,primary,auc_m2_minus_md,0.308749,0.225769,0.392598,266.0,148.0,118.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2017-2021,WR,drafted,primary,auc_md,0.446461,,,266.0,148.0,118.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,DB,drafted,primary,delta_auc_tests,0.222215,0.130087,0.312103,297.0,223.0,74.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2022-2026,DB,drafted,primary,fog_incremental,0.545376,0.420138,0.698945,297.0,223.0,74.0,,,reported
+C2,fog is only the participation pattern,2022-2026,DB,drafted,primary,auc_m2_minus_md,0.176948,0.094411,0.262879,297.0,223.0,74.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,DB,drafted,primary,auc_md,0.556478,,,297.0,223.0,74.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,DL,drafted,primary,delta_auc_tests,0.296676,0.195722,0.391768,308.0,232.0,76.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2022-2026,DL,drafted,primary,fog_incremental,0.585039,0.470634,0.709189,308.0,232.0,76.0,,,reported
+C2,fog is only the participation pattern,2022-2026,DL,drafted,primary,auc_m2_minus_md,0.082322,0.001528,0.165894,308.0,232.0,76.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,DL,drafted,primary,auc_md,0.499404,,,308.0,232.0,76.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,LB,drafted,primary,delta_auc_tests,0.166334,0.056687,0.275475,135.0,91.0,44.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2022-2026,LB,drafted,primary,fog_incremental,0.596608,0.398072,0.841436,135.0,91.0,44.0,,,reported
+C2,fog is only the participation pattern,2022-2026,LB,drafted,primary,auc_m2_minus_md,0.244256,0.114879,0.368906,135.0,91.0,44.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,LB,drafted,primary,auc_md,0.50974,,,135.0,91.0,44.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,OL,drafted,primary,delta_auc_tests,0.192329,0.085514,0.294978,285.0,217.0,68.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2022-2026,OL,drafted,primary,fog_incremental,0.618907,0.470412,0.807221,285.0,217.0,68.0,,,reported
+C2,fog is only the participation pattern,2022-2026,OL,drafted,primary,auc_m2_minus_md,0.20412,0.111589,0.297467,285.0,217.0,68.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,OL,drafted,primary,auc_md,0.483532,,,285.0,217.0,68.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,QB,drafted,primary,delta_auc_tests,0.095197,-0.057483,0.258169,75.0,53.0,22.0,,,tests add little
+C1,"fog differences are body type, not tests",2022-2026,QB,drafted,primary,fog_incremental,0.806957,0.51921,1.0,75.0,53.0,22.0,,,reported
+C2,fog is only the participation pattern,2022-2026,QB,drafted,primary,auc_m2_minus_md,0.049314,-0.053195,0.14837,75.0,53.0,22.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,QB,drafted,primary,auc_md,0.552744,,,75.0,53.0,22.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,RB,drafted,primary,delta_auc_tests,0.064043,-0.031074,0.162766,144.0,94.0,50.0,,,tests add little
+C1,"fog differences are body type, not tests",2022-2026,RB,drafted,primary,fog_incremental,0.840234,0.641056,1.0,144.0,94.0,50.0,,,reported
+C2,fog is only the participation pattern,2022-2026,RB,drafted,primary,auc_m2_minus_md,0.162872,0.052125,0.277449,144.0,94.0,50.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,RB,drafted,primary,auc_md,0.500319,,,144.0,94.0,50.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,TE,drafted,primary,delta_auc_tests,0.113884,-0.034948,0.264984,105.0,76.0,29.0,,,tests add little
+C1,"fog differences are body type, not tests",2022-2026,TE,drafted,primary,fog_incremental,0.78021,0.543645,1.0,105.0,76.0,29.0,,,reported
+C2,fog is only the participation pattern,2022-2026,TE,drafted,primary,auc_m2_minus_md,0.058984,-0.074887,0.202836,105.0,76.0,29.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,TE,drafted,primary,auc_md,0.536751,,,105.0,76.0,29.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,WR,drafted,primary,delta_auc_tests,0.11663,0.025738,0.208122,223.0,151.0,72.0,,,tests add information beyond body measures
+C1,"fog differences are body type, not tests",2022-2026,WR,drafted,primary,fog_incremental,0.734728,0.561707,0.934496,223.0,151.0,72.0,,,reported
+C2,fog is only the participation pattern,2022-2026,WR,drafted,primary,auc_m2_minus_md,0.317237,0.212649,0.419893,223.0,151.0,72.0,,,test results add beyond participation
+C2,fog is only the participation pattern,2022-2026,WR,drafted,primary,auc_md,0.359731,,,223.0,151.0,72.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,DB,drafted_raw,primary,delta_auc_tests,0.266769,0.217892,0.317588,972.0,687.0,285.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,DB,drafted_raw,primary,fog_incremental,0.473749,0.405435,0.548027,972.0,687.0,285.0,,,reported
+C2,fog is only the participation pattern,2000-2016,DB,drafted_raw,primary,auc_m2_minus_md,0.277862,0.228035,0.324775,972.0,687.0,285.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,DB,drafted_raw,primary,auc_md,0.481984,,,972.0,687.0,285.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,DL,drafted_raw,primary,delta_auc_tests,0.158293,0.109341,0.207293,864.0,624.0,240.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,DL,drafted_raw,primary,fog_incremental,0.641416,0.555964,0.738534,864.0,624.0,240.0,,,reported
+C2,fog is only the participation pattern,2000-2016,DL,drafted_raw,primary,auc_m2_minus_md,0.214533,0.160597,0.266963,864.0,624.0,240.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,DL,drafted_raw,primary,auc_md,0.50232,,,864.0,624.0,240.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,LB,drafted_raw,primary,delta_auc_tests,0.148386,0.091332,0.204214,636.0,452.0,184.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,LB,drafted_raw,primary,fog_incremental,0.659183,0.559908,0.772279,636.0,452.0,184.0,,,reported
+C2,fog is only the participation pattern,2000-2016,LB,drafted_raw,primary,auc_m2_minus_md,0.223265,0.162605,0.285063,636.0,452.0,184.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,LB,drafted_raw,primary,auc_md,0.489738,,,636.0,452.0,184.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,OL,drafted_raw,primary,delta_auc_tests,0.176354,0.129571,0.221902,917.0,608.0,309.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,OL,drafted_raw,primary,fog_incremental,0.60915,0.531655,0.695107,917.0,608.0,309.0,,,reported
+C2,fog is only the participation pattern,2000-2016,OL,drafted_raw,primary,auc_m2_minus_md,0.210654,0.161372,0.260077,917.0,608.0,309.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,OL,drafted_raw,primary,auc_md,0.514494,,,917.0,608.0,309.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,QB,drafted_raw,primary,delta_auc_tests,0.054388,0.002858,0.108409,316.0,187.0,129.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,QB,drafted_raw,primary,fog_incremental,0.848007,0.713913,0.991103,316.0,187.0,129.0,,,reported
+C2,fog is only the participation pattern,2000-2016,QB,drafted_raw,primary,auc_m2_minus_md,0.15678,0.089085,0.226813,316.0,187.0,129.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,QB,drafted_raw,primary,auc_md,0.539775,,,316.0,187.0,129.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,RB,drafted_raw,primary,delta_auc_tests,0.168099,0.110741,0.225086,592.0,350.0,242.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,RB,drafted_raw,primary,fog_incremental,0.63581,0.539928,0.744922,592.0,350.0,242.0,,,reported
+C2,fog is only the participation pattern,2000-2016,RB,drafted_raw,primary,auc_m2_minus_md,0.226051,0.165421,0.283402,592.0,350.0,242.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,RB,drafted_raw,primary,auc_md,0.480478,,,592.0,350.0,242.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,TE,drafted_raw,primary,delta_auc_tests,0.23185,0.135158,0.326309,300.0,200.0,100.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,TE,drafted_raw,primary,fog_incremental,0.567444,0.437856,0.723402,300.0,200.0,100.0,,,reported
+C2,fog is only the participation pattern,2000-2016,TE,drafted_raw,primary,auc_m2_minus_md,0.253175,0.168491,0.338554,300.0,200.0,100.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,TE,drafted_raw,primary,auc_md,0.442675,,,300.0,200.0,100.0,,,reported
+C1,"fog differences are body type, not tests",2000-2016,WR,drafted_raw,primary,delta_auc_tests,0.24448,0.194044,0.292922,757.0,474.0,283.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2000-2016,WR,drafted_raw,primary,fog_incremental,0.501891,0.429763,0.58246,757.0,474.0,283.0,,,reported
+C2,fog is only the participation pattern,2000-2016,WR,drafted_raw,primary,auc_m2_minus_md,0.257268,0.20603,0.306477,757.0,474.0,283.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2000-2016,WR,drafted_raw,primary,auc_md,0.496396,,,757.0,474.0,283.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,DB,drafted_raw,primary,delta_auc_tests,0.136313,0.0721,0.198685,352.0,222.0,130.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,DB,drafted_raw,primary,fog_incremental,0.64972,0.529148,0.801916,352.0,222.0,130.0,,,reported
+C2,fog is only the participation pattern,2017-2021,DB,drafted_raw,primary,auc_m2_minus_md,0.200554,0.134456,0.268556,352.0,222.0,130.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,DB,drafted_raw,primary,auc_md,0.546604,,,352.0,222.0,130.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,DL,drafted_raw,primary,delta_auc_tests,0.092186,0.021948,0.162488,286.0,201.0,85.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,DL,drafted_raw,primary,fog_incremental,0.762944,0.611,0.93528,286.0,201.0,85.0,,,reported
+C2,fog is only the participation pattern,2017-2021,DL,drafted_raw,primary,auc_m2_minus_md,0.350629,0.261106,0.438341,286.0,201.0,85.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,DL,drafted_raw,primary,auc_md,0.352678,,,286.0,201.0,85.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,LB,drafted_raw,primary,delta_auc_tests,0.16715,0.067908,0.257479,194.0,118.0,76.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,LB,drafted_raw,primary,fog_incremental,0.616526,0.460593,0.825396,194.0,118.0,76.0,,,reported
+C2,fog is only the participation pattern,2017-2021,LB,drafted_raw,primary,auc_m2_minus_md,0.265388,0.155876,0.372438,194.0,118.0,76.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,LB,drafted_raw,primary,auc_md,0.465879,,,194.0,118.0,76.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,OL,drafted_raw,primary,delta_auc_tests,0.25473,0.161842,0.346242,273.0,171.0,102.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,OL,drafted_raw,primary,fog_incremental,0.551529,0.438799,0.689387,273.0,171.0,102.0,,,reported
+C2,fog is only the participation pattern,2017-2021,OL,drafted_raw,primary,auc_m2_minus_md,0.337519,0.245498,0.419622,273.0,171.0,102.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,OL,drafted_raw,primary,auc_md,0.349215,,,273.0,171.0,102.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,QB,drafted_raw,primary,delta_auc_tests,0.174774,0.029977,0.32015,86.0,52.0,34.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,QB,drafted_raw,primary,fog_incremental,0.679461,0.466155,0.932482,86.0,52.0,34.0,,,reported
+C2,fog is only the participation pattern,2017-2021,QB,drafted_raw,primary,auc_m2_minus_md,0.114536,-0.030034,0.261333,86.0,52.0,34.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,QB,drafted_raw,primary,auc_md,0.514989,,,86.0,52.0,34.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,RB,drafted_raw,primary,delta_auc_tests,0.484259,0.374365,0.584374,165.0,91.0,74.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,RB,drafted_raw,primary,fog_incremental,0.321049,0.224339,0.436035,165.0,91.0,74.0,,,reported
+C2,fog is only the participation pattern,2017-2021,RB,drafted_raw,primary,auc_m2_minus_md,0.283932,0.173133,0.385952,165.0,91.0,74.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,RB,drafted_raw,primary,auc_md,0.48708,,,165.0,91.0,74.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,TE,drafted_raw,primary,delta_auc_tests,0.011111,-0.119722,0.131541,107.0,62.0,45.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2017-2021,TE,drafted_raw,primary,fog_incremental,0.973043,0.711889,1.0,107.0,62.0,45.0,,,reported
+C2,fog is only the participation pattern,2017-2021,TE,drafted_raw,primary,auc_m2_minus_md,0.153584,0.03871,0.265269,107.0,62.0,45.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,TE,drafted_raw,primary,auc_md,0.445341,,,107.0,62.0,45.0,,,reported
+C1,"fog differences are body type, not tests",2017-2021,WR,drafted_raw,primary,delta_auc_tests,0.191943,0.106027,0.275485,266.0,141.0,125.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2017-2021,WR,drafted_raw,primary,fog_incremental,0.581933,0.449486,0.74949,266.0,141.0,125.0,,,reported
+C2,fog is only the participation pattern,2017-2021,WR,drafted_raw,primary,auc_m2_minus_md,0.262695,0.179908,0.344865,266.0,141.0,125.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2017-2021,WR,drafted_raw,primary,auc_md,0.470128,,,266.0,141.0,125.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,DB,drafted_raw,primary,delta_auc_tests,0.148425,0.058028,0.2429,297.0,201.0,96.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2022-2026,DB,drafted_raw,primary,fog_incremental,0.717164,0.571668,0.878867,297.0,201.0,96.0,,,reported
+C2,fog is only the participation pattern,2022-2026,DB,drafted_raw,primary,auc_m2_minus_md,0.158945,0.085558,0.229901,297.0,201.0,96.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,DB,drafted_raw,primary,auc_md,0.464708,,,297.0,201.0,96.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,DL,drafted_raw,primary,delta_auc_tests,0.168126,0.072366,0.259693,308.0,207.0,101.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2022-2026,DL,drafted_raw,primary,fog_incremental,0.744902,0.625401,0.880415,308.0,207.0,101.0,,,reported
+C2,fog is only the participation pattern,2022-2026,DL,drafted_raw,primary,auc_m2_minus_md,0.044841,-0.033394,0.12417,308.0,207.0,101.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,DL,drafted_raw,primary,auc_md,0.464223,,,308.0,207.0,101.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,LB,drafted_raw,primary,delta_auc_tests,0.123059,0.018112,0.227071,135.0,85.0,50.0,,,"supplied field (C11, side by side): tests add information beyond body measures"
+C1,"fog differences are body type, not tests",2022-2026,LB,drafted_raw,primary,fog_incremental,0.698211,0.494335,0.950192,135.0,85.0,50.0,,,reported
+C2,fog is only the participation pattern,2022-2026,LB,drafted_raw,primary,auc_m2_minus_md,0.276,0.157159,0.399553,135.0,85.0,50.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,LB,drafted_raw,primary,auc_md,0.439294,,,135.0,85.0,50.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,OL,drafted_raw,primary,delta_auc_tests,0.08037,-0.004419,0.165406,285.0,180.0,105.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2022-2026,OL,drafted_raw,primary,fog_incremental,0.825803,0.671975,1.0,285.0,180.0,105.0,,,reported
+C2,fog is only the participation pattern,2022-2026,OL,drafted_raw,primary,auc_m2_minus_md,0.105979,0.030104,0.186296,285.0,180.0,105.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,OL,drafted_raw,primary,auc_md,0.513016,,,285.0,180.0,105.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,QB,drafted_raw,primary,delta_auc_tests,0.083612,-0.076108,0.24584,75.0,52.0,23.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2022-2026,QB,drafted_raw,primary,fog_incremental,0.82238,0.525138,1.0,75.0,52.0,23.0,,,reported
+C2,fog is only the participation pattern,2022-2026,QB,drafted_raw,primary,auc_m2_minus_md,0.051839,-0.047659,0.156355,75.0,52.0,23.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,QB,drafted_raw,primary,auc_md,0.561037,,,75.0,52.0,23.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,RB,drafted_raw,primary,delta_auc_tests,0.051984,-0.052981,0.147852,144.0,84.0,60.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2022-2026,RB,drafted_raw,primary,fog_incremental,0.877912,0.681138,1.0,144.0,84.0,60.0,,,reported
+C2,fog is only the participation pattern,2022-2026,RB,drafted_raw,primary,auc_m2_minus_md,0.113294,0.012882,0.212907,144.0,84.0,60.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,RB,drafted_raw,primary,auc_md,0.512897,,,144.0,84.0,60.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,TE,drafted_raw,primary,delta_auc_tests,0.066781,-0.086911,0.210199,105.0,73.0,32.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2022-2026,TE,drafted_raw,primary,fog_incremental,0.875796,0.64257,1.0,105.0,73.0,32.0,,,reported
+C2,fog is only the participation pattern,2022-2026,TE,drafted_raw,primary,auc_m2_minus_md,0.000856,-0.133134,0.131421,105.0,73.0,32.0,,,"supplied field (C11, side by side): participation signal"
+C2,fog is only the participation pattern,2022-2026,TE,drafted_raw,primary,auc_md,0.528253,,,105.0,73.0,32.0,,,reported
+C1,"fog differences are body type, not tests",2022-2026,WR,drafted_raw,primary,delta_auc_tests,0.058988,-0.028957,0.145234,223.0,137.0,86.0,,,"supplied field (C11, side by side): tests add little"
+C1,"fog differences are body type, not tests",2022-2026,WR,drafted_raw,primary,fog_incremental,0.863886,0.693793,1.0,223.0,137.0,86.0,,,reported
+C2,fog is only the participation pattern,2022-2026,WR,drafted_raw,primary,auc_m2_minus_md,0.206162,0.107616,0.307679,223.0,137.0,86.0,,,"supplied field (C11, side by side): test results add beyond participation"
+C2,fog is only the participation pattern,2022-2026,WR,drafted_raw,primary,auc_md,0.419453,,,223.0,137.0,86.0,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),ALL,ALL,drafted,M2,pooled_auc_change_2000_16_to_2022_26,-0.039119,-0.071783,-0.006745,,,,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),ALL,ALL,drafted,MC,pooled_auc_change_2000_16_to_2022_26,-0.033848,-0.066012,-0.001826,,,,,,holds: the drop keeps its sign under the common battery and its interval excludes 0
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,QB,drafted,MC,fog_shrunk,0.645484,0.562307,0.734678,75.0,53.0,22.0,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,RB,drafted,MC,fog_shrunk,0.644338,0.565383,0.728719,144.0,94.0,50.0,3.0,4.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,WR,drafted,MC,fog_shrunk,0.638346,0.563246,0.718451,223.0,151.0,72.0,4.0,5.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,TE,drafted,MC,fog_shrunk,0.659559,0.576473,0.748325,105.0,76.0,29.0,2.0,2.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,OL,drafted,MC,fog_shrunk,0.651741,0.576907,0.731295,285.0,217.0,68.0,5.0,3.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,DL,drafted,MC,fog_shrunk,0.679431,0.603651,0.759551,308.0,232.0,76.0,1.0,1.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,LB,drafted,MC,fog_shrunk,0.627133,0.547221,0.712986,135.0,91.0,44.0,6.0,6.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,DB,drafted,MC,fog_shrunk,0.606866,0.536592,0.682053,297.0,223.0,74.0,7.0,7.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,ALL,drafted,MC,spearman_eligible,0.892857,,,7.0,,,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,ALL,drafted,MC,top3_overlap,2.0,,,,,,,,"top 3 largely shared (primary top 3: DL, RB, WR; variant: DL, OL, RB)"
+C3,fog is the DNP regime (agility tests vanished after 2021),ALL,ALL,drafted_raw,M2,pooled_auc_change_2000_16_to_2022_26,-0.094778,-0.126727,-0.064281,,,,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),ALL,ALL,drafted_raw,MC,pooled_auc_change_2000_16_to_2022_26,-0.085292,-0.116054,-0.054282,,,,,,"supplied field (C11, side by side): holds: the drop keeps its sign under the common battery and its interval excludes 0"
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,QB,drafted_raw,MC,fog_shrunk,0.758214,0.694659,0.823913,75.0,52.0,23.0,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,RB,drafted_raw,MC,fog_shrunk,0.760838,0.699253,0.824409,144.0,84.0,60.0,4.0,4.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,WR,drafted_raw,MC,fog_shrunk,0.75137,0.691576,0.813122,223.0,137.0,86.0,6.0,6.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,TE,drafted_raw,MC,fog_shrunk,0.776471,0.713127,0.841761,105.0,73.0,32.0,2.0,2.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,OL,drafted_raw,MC,fog_shrunk,0.770306,0.71148,0.830859,285.0,180.0,105.0,3.0,3.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,DL,drafted_raw,MC,fog_shrunk,0.780073,0.721079,0.84072,308.0,207.0,101.0,1.0,1.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,LB,drafted_raw,MC,fog_shrunk,0.746715,0.684845,0.810729,135.0,85.0,50.0,7.0,7.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,DB,drafted_raw,MC,fog_shrunk,0.754339,0.695708,0.814825,297.0,201.0,96.0,5.0,5.0,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,ALL,drafted_raw,MC,spearman_eligible,1.0,,,7.0,,,,,reported
+C3,fog is the DNP regime (agility tests vanished after 2021),2022-2026,ALL,drafted_raw,MC,top3_overlap,3.0,,,,,,,,"supplied field (C11, side by side): top 3 largely shared (primary top 3: DL, OL, TE; variant: DL, OL, TE)"
+C4,fog is driven by players who took no test,2022-2026,QB,drafted,without_all_dnp,fog_shrunk,0.845401,0.602014,1.10912,37.0,21.0,16.0,,,reported
+C4,fog is driven by players who took no test,2022-2026,RB,drafted,without_all_dnp,fog_shrunk,0.694626,0.532387,0.876769,118.0,80.0,38.0,3.0,3.0,reported
+C4,fog is driven by players who took no test,2022-2026,WR,drafted,without_all_dnp,fog_shrunk,0.64524,0.506799,0.801207,196.0,135.0,61.0,4.0,4.0,reported
+C4,fog is driven by players who took no test,2022-2026,TE,drafted,without_all_dnp,fog_shrunk,0.790517,0.578547,1.024191,82.0,61.0,21.0,2.0,1.0,reported
+C4,fog is driven by players who took no test,2022-2026,OL,drafted,without_all_dnp,fog_shrunk,0.59509,0.459856,0.750708,234.0,181.0,53.0,5.0,5.0,reported
+C4,fog is driven by players who took no test,2022-2026,DL,drafted,without_all_dnp,fog_shrunk,0.731015,0.595359,0.878254,252.0,193.0,59.0,1.0,2.0,reported
+C4,fog is driven by players who took no test,2022-2026,LB,drafted,without_all_dnp,fog_shrunk,0.539196,0.388268,0.722493,106.0,72.0,34.0,6.0,6.0,reported
+C4,fog is driven by players who took no test,2022-2026,DB,drafted,without_all_dnp,fog_shrunk,0.471716,0.3644,0.59906,251.0,192.0,59.0,7.0,7.0,reported
+C4,fog is driven by players who took no test,2022-2026,ALL,drafted,without_all_dnp,spearman_eligible,0.964286,,,7.0,,,,,reported
+C4,fog is driven by players who took no test,2022-2026,ALL,drafted,without_all_dnp,top3_overlap,3.0,,,,,,,,"top 3 unchanged (primary top 3: DL, RB, WR; variant: DL, RB, WR)"
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,drafted,z_year_only,fog_shrunk,0.671041,0.559066,0.7931,75.0,53.0,22.0,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,drafted,z_year_only,fog_shrunk,0.658002,0.557242,0.767291,144.0,94.0,50.0,3.0,4.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,drafted,z_year_only,fog_shrunk,0.662149,0.566984,0.764761,223.0,151.0,72.0,4.0,3.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,drafted,z_year_only,fog_shrunk,0.682358,0.571599,0.80252,105.0,76.0,29.0,2.0,2.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,drafted,z_year_only,fog_shrunk,0.645684,0.553624,0.745165,285.0,217.0,68.0,5.0,5.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,drafted,z_year_only,fog_shrunk,0.738948,0.643447,0.839849,308.0,232.0,76.0,1.0,1.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,drafted,z_year_only,fog_shrunk,0.63348,0.530965,0.74574,135.0,91.0,44.0,6.0,6.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,drafted,z_year_only,fog_shrunk,0.606823,0.522111,0.69878,297.0,223.0,74.0,7.0,7.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted,z_year_only,spearman_eligible,0.964286,,,7.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted,z_year_only,top3_overlap,3.0,,,,,,,,"top 3 unchanged (primary top 3: DL, RB, WR; variant: DL, RB, WR)"
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,drafted,z_era_all,fog_shrunk,0.682003,0.541952,0.83746,75.0,53.0,22.0,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,drafted,z_era_all,fog_shrunk,0.629121,0.512739,0.758448,144.0,94.0,50.0,3.0,4.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,drafted,z_era_all,fog_shrunk,0.625378,0.517272,0.74473,223.0,151.0,72.0,4.0,5.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,drafted,z_era_all,fog_shrunk,0.674746,0.541563,0.822217,105.0,76.0,29.0,2.0,2.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,drafted,z_era_all,fog_shrunk,0.630231,0.525885,0.744821,285.0,217.0,68.0,5.0,3.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,drafted,z_era_all,fog_shrunk,0.748802,0.639019,0.865454,308.0,232.0,76.0,1.0,1.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,drafted,z_era_all,fog_shrunk,0.56031,0.44602,0.690865,135.0,91.0,44.0,6.0,7.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,drafted,z_era_all,fog_shrunk,0.581706,0.48749,0.685874,297.0,223.0,74.0,7.0,6.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted,z_era_all,spearman_eligible,0.857143,,,7.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted,z_era_all,top3_overlap,2.0,,,,,,,,"top 3 changes with the z-score reference (primary top 3: DL, RB, WR; variant: DL, OL, RB)"
+C14,fog differences reflect school exposure,2022-2026,QB,drafted,with_school_tier,fog_shrunk,0.646965,0.51403,0.795866,75.0,53.0,22.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,RB,drafted,with_school_tier,fog_shrunk,0.648764,0.528493,0.781862,144.0,94.0,50.0,3.0,4.0,reported
+C14,fog differences reflect school exposure,2022-2026,WR,drafted,with_school_tier,fog_shrunk,0.652586,0.544433,0.770845,223.0,151.0,72.0,4.0,3.0,reported
+C14,fog differences reflect school exposure,2022-2026,TE,drafted,with_school_tier,fog_shrunk,0.706976,0.571566,0.85526,105.0,76.0,29.0,2.0,2.0,reported
+C14,fog differences reflect school exposure,2022-2026,OL,drafted,with_school_tier,fog_shrunk,0.640183,0.53645,0.753645,285.0,217.0,68.0,5.0,5.0,reported
+C14,fog differences reflect school exposure,2022-2026,DL,drafted,with_school_tier,fog_shrunk,0.754631,0.647099,0.86856,308.0,232.0,76.0,1.0,1.0,reported
+C14,fog differences reflect school exposure,2022-2026,LB,drafted,with_school_tier,fog_shrunk,0.578746,0.460897,0.712773,135.0,91.0,44.0,6.0,6.0,reported
+C14,fog differences reflect school exposure,2022-2026,DB,drafted,with_school_tier,fog_shrunk,0.575194,0.482284,0.678007,297.0,223.0,74.0,7.0,7.0,reported
+C14,fog differences reflect school exposure,2022-2026,ALL,drafted,with_school_tier,spearman_eligible,0.964286,,,7.0,,,,,reported
+C14,fog differences reflect school exposure,2022-2026,ALL,drafted,with_school_tier,top3_overlap,3.0,,,,,,,,"top 3 unchanged (primary top 3: DL, RB, WR; variant: DL, RB, WR)"
+C14,fog differences reflect school exposure,2022-2026,QB,drafted,with_school_tier,auc_m0_with_tier,0.703259,0.567753,0.825043,75.0,53.0,22.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,RB,drafted,with_school_tier,auc_m0_with_tier,0.595106,0.494894,0.694904,144.0,94.0,50.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,WR,drafted,with_school_tier,auc_m0_with_tier,0.553716,0.476699,0.633395,223.0,151.0,72.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,TE,drafted,with_school_tier,auc_m0_with_tier,0.41833,0.294453,0.544465,105.0,76.0,29.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,OL,drafted,with_school_tier,auc_m0_with_tier,0.490173,0.403629,0.573534,285.0,217.0,68.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,DL,drafted,with_school_tier,auc_m0_with_tier,0.411695,0.338759,0.484178,308.0,232.0,76.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,LB,drafted,with_school_tier,auc_m0_with_tier,0.60015,0.492739,0.703066,135.0,91.0,44.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,DB,drafted,with_school_tier,auc_m0_with_tier,0.492728,0.416902,0.566722,297.0,223.0,74.0,,,reported
+C4,fog is driven by players who took no test,2022-2026,QB,drafted_raw,without_all_dnp,fog_shrunk,0.840209,0.691274,0.996794,37.0,20.0,17.0,,,reported
+C4,fog is driven by players who took no test,2022-2026,RB,drafted_raw,without_all_dnp,fog_shrunk,0.779526,0.657195,0.909209,118.0,73.0,45.0,4.0,3.0,reported
+C4,fog is driven by players who took no test,2022-2026,WR,drafted_raw,without_all_dnp,fog_shrunk,0.767248,0.653509,0.887732,196.0,122.0,74.0,6.0,4.0,reported
+C4,fog is driven by players who took no test,2022-2026,TE,drafted_raw,without_all_dnp,fog_shrunk,0.81565,0.676655,0.962433,82.0,58.0,24.0,2.0,1.0,reported
+C4,fog is driven by players who took no test,2022-2026,OL,drafted_raw,without_all_dnp,fog_shrunk,0.730169,0.623542,0.84385,234.0,149.0,85.0,3.0,5.0,reported
+C4,fog is driven by players who took no test,2022-2026,DL,drafted_raw,without_all_dnp,fog_shrunk,0.814983,0.708568,0.925921,252.0,172.0,80.0,1.0,2.0,reported
+C4,fog is driven by players who took no test,2022-2026,LB,drafted_raw,without_all_dnp,fog_shrunk,0.710072,0.584101,0.84696,106.0,69.0,37.0,7.0,6.0,reported
+C4,fog is driven by players who took no test,2022-2026,DB,drafted_raw,without_all_dnp,fog_shrunk,0.704416,0.601423,0.814771,251.0,172.0,79.0,5.0,7.0,reported
+C4,fog is driven by players who took no test,2022-2026,ALL,drafted_raw,without_all_dnp,spearman_eligible,0.714286,,,7.0,,,,,reported
+C4,fog is driven by players who took no test,2022-2026,ALL,drafted_raw,without_all_dnp,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): top 3 changes without all-DNP rows (primary top 3: DL, OL, TE; variant: DL, RB, TE)"
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,drafted_raw,z_year_only,fog_shrunk,0.754074,0.634799,0.881292,75.0,52.0,23.0,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,drafted_raw,z_year_only,fog_shrunk,0.766471,0.660017,0.878834,144.0,84.0,60.0,4.0,6.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,drafted_raw,z_year_only,fog_shrunk,0.777182,0.677554,0.881693,223.0,137.0,86.0,6.0,3.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,drafted_raw,z_year_only,fog_shrunk,0.822332,0.703916,0.946127,105.0,73.0,32.0,2.0,2.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,drafted_raw,z_year_only,fog_shrunk,0.773998,0.680216,0.872165,285.0,180.0,105.0,3.0,5.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,drafted_raw,z_year_only,fog_shrunk,0.875991,0.779533,0.97485,308.0,207.0,101.0,1.0,1.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,drafted_raw,z_year_only,fog_shrunk,0.746594,0.637242,0.862831,135.0,85.0,50.0,7.0,7.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,drafted_raw,z_year_only,fog_shrunk,0.774533,0.680086,0.873417,297.0,201.0,96.0,5.0,4.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted_raw,z_year_only,spearman_eligible,0.678571,,,7.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted_raw,z_year_only,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): top 3 changes with the z-score reference (primary top 3: DL, OL, TE; variant: DL, TE, WR)"
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,drafted_raw,z_era_all,fog_shrunk,0.772088,0.613036,0.944311,75.0,52.0,23.0,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,drafted_raw,z_era_all,fog_shrunk,0.72312,0.59421,0.862832,144.0,84.0,60.0,4.0,6.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,drafted_raw,z_era_all,fog_shrunk,0.748316,0.630316,0.874306,223.0,137.0,86.0,6.0,5.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,drafted_raw,z_era_all,fog_shrunk,0.819938,0.667061,0.982039,105.0,73.0,32.0,2.0,2.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,drafted_raw,z_era_all,fog_shrunk,0.758171,0.650176,0.872509,285.0,180.0,105.0,3.0,4.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,drafted_raw,z_era_all,fog_shrunk,0.92332,0.810312,1.038333,308.0,207.0,101.0,1.0,1.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,drafted_raw,z_era_all,fog_shrunk,0.657009,0.526979,0.801662,135.0,85.0,50.0,7.0,7.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,drafted_raw,z_era_all,fog_shrunk,0.775926,0.664924,0.893062,297.0,201.0,96.0,5.0,3.0,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted_raw,z_era_all,spearman_eligible,0.821429,,,7.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,ALL,drafted_raw,z_era_all,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): top 3 changes with the z-score reference (primary top 3: DL, OL, TE; variant: DB, DL, TE)"
+C14,fog differences reflect school exposure,2022-2026,QB,drafted_raw,with_school_tier,fog_shrunk,0.71349,0.556342,0.887731,75.0,52.0,23.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,RB,drafted_raw,with_school_tier,fog_shrunk,0.745606,0.613822,0.887567,144.0,84.0,60.0,4.0,4.0,reported
+C14,fog differences reflect school exposure,2022-2026,WR,drafted_raw,with_school_tier,fog_shrunk,0.762096,0.642176,0.889735,223.0,137.0,86.0,6.0,3.0,reported
+C14,fog differences reflect school exposure,2022-2026,TE,drafted_raw,with_school_tier,fog_shrunk,0.849705,0.691017,1.016535,105.0,73.0,32.0,2.0,2.0,reported
+C14,fog differences reflect school exposure,2022-2026,OL,drafted_raw,with_school_tier,fog_shrunk,0.726554,0.620391,0.839825,285.0,180.0,105.0,3.0,6.0,reported
+C14,fog differences reflect school exposure,2022-2026,DL,drafted_raw,with_school_tier,fog_shrunk,0.909192,0.795477,1.025325,308.0,207.0,101.0,1.0,1.0,reported
+C14,fog differences reflect school exposure,2022-2026,LB,drafted_raw,with_school_tier,fog_shrunk,0.652073,0.518836,0.801021,135.0,85.0,50.0,7.0,7.0,reported
+C14,fog differences reflect school exposure,2022-2026,DB,drafted_raw,with_school_tier,fog_shrunk,0.735095,0.626833,0.850475,297.0,201.0,96.0,5.0,5.0,reported
+C14,fog differences reflect school exposure,2022-2026,ALL,drafted_raw,with_school_tier,spearman_eligible,0.678571,,,7.0,,,,,reported
+C14,fog differences reflect school exposure,2022-2026,ALL,drafted_raw,with_school_tier,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): school mix is a caveat: top 3 changes (primary top 3: DL, OL, TE; variant: DL, TE, WR)"
+C14,fog differences reflect school exposure,2022-2026,QB,drafted_raw,with_school_tier,auc_m0_with_tier,0.730769,0.596133,0.845318,75.0,52.0,23.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,RB,drafted_raw,with_school_tier,auc_m0_with_tier,0.577778,0.481349,0.672029,144.0,84.0,60.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,WR,drafted_raw,with_school_tier,auc_m0_with_tier,0.568325,0.490918,0.64429,223.0,137.0,86.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,TE,drafted_raw,with_school_tier,auc_m0_with_tier,0.414812,0.297078,0.543236,105.0,73.0,32.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,OL,drafted_raw,with_school_tier,auc_m0_with_tier,0.542646,0.473218,0.613333,285.0,180.0,105.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,DL,drafted_raw,with_school_tier,auc_m0_with_tier,0.436839,0.373215,0.506198,308.0,207.0,101.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,LB,drafted_raw,with_school_tier,auc_m0_with_tier,0.599059,0.499529,0.692494,135.0,85.0,50.0,,,reported
+C14,fog differences reflect school exposure,2022-2026,DB,drafted_raw,with_school_tier,auc_m0_with_tier,0.52016,0.444648,0.589608,297.0,201.0,96.0,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_forty_yd_dash,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_vertical_jump,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_bench_press,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_broad_jump,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_three_cone_drill,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DB,all,counts,n_fallback_shuttle_20yd,0.0,,,972.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_forty_yd_dash,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_vertical_jump,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_bench_press,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_broad_jump,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_three_cone_drill,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,DL,all,counts,n_fallback_shuttle_20yd,0.0,,,864.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_forty_yd_dash,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_vertical_jump,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_bench_press,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_broad_jump,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_three_cone_drill,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,LB,all,counts,n_fallback_shuttle_20yd,0.0,,,636.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_forty_yd_dash,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_vertical_jump,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_bench_press,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_broad_jump,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_three_cone_drill,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,OL,all,counts,n_fallback_shuttle_20yd,0.0,,,917.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_forty_yd_dash,0.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_vertical_jump,0.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_bench_press,18.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_broad_jump,0.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_three_cone_drill,9.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,QB,all,counts,n_fallback_shuttle_20yd,9.0,,,316.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_forty_yd_dash,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_vertical_jump,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_bench_press,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_broad_jump,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_three_cone_drill,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,RB,all,counts,n_fallback_shuttle_20yd,0.0,,,592.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_forty_yd_dash,0.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_vertical_jump,16.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_bench_press,17.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_broad_jump,8.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_three_cone_drill,40.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,TE,all,counts,n_fallback_shuttle_20yd,39.0,,,300.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_forty_yd_dash,0.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_vertical_jump,0.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_bench_press,8.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_broad_jump,0.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_three_cone_drill,0.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2000-2016,WR,all,counts,n_fallback_shuttle_20yd,0.0,,,757.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_forty_yd_dash,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_vertical_jump,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_bench_press,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_broad_jump,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_three_cone_drill,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DB,all,counts,n_fallback_shuttle_20yd,0.0,,,352.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_forty_yd_dash,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_vertical_jump,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_bench_press,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_broad_jump,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_three_cone_drill,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,DL,all,counts,n_fallback_shuttle_20yd,0.0,,,286.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_forty_yd_dash,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_vertical_jump,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_bench_press,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_broad_jump,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_three_cone_drill,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,LB,all,counts,n_fallback_shuttle_20yd,0.0,,,194.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_forty_yd_dash,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_vertical_jump,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_bench_press,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_broad_jump,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_three_cone_drill,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,OL,all,counts,n_fallback_shuttle_20yd,0.0,,,273.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_forty_yd_dash,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_vertical_jump,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_bench_press,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_broad_jump,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_three_cone_drill,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,QB,all,counts,n_fallback_shuttle_20yd,0.0,,,86.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_forty_yd_dash,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_vertical_jump,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_bench_press,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_broad_jump,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_three_cone_drill,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,RB,all,counts,n_fallback_shuttle_20yd,0.0,,,165.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_forty_yd_dash,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_vertical_jump,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_bench_press,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_broad_jump,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_three_cone_drill,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,TE,all,counts,n_fallback_shuttle_20yd,0.0,,,107.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_forty_yd_dash,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_vertical_jump,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_bench_press,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_broad_jump,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_three_cone_drill,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2017-2021,WR,all,counts,n_fallback_shuttle_20yd,0.0,,,266.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_forty_yd_dash,0.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_vertical_jump,0.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_bench_press,0.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_broad_jump,0.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_three_cone_drill,38.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DB,all,counts,n_fallback_shuttle_20yd,15.0,,,297.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_forty_yd_dash,0.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_vertical_jump,0.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_bench_press,8.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_broad_jump,0.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_three_cone_drill,7.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,DL,all,counts,n_fallback_shuttle_20yd,8.0,,,308.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_forty_yd_dash,0.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_vertical_jump,0.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_bench_press,25.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_broad_jump,0.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_three_cone_drill,22.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,LB,all,counts,n_fallback_shuttle_20yd,22.0,,,135.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_forty_yd_dash,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_vertical_jump,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_bench_press,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_broad_jump,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_three_cone_drill,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,OL,all,counts,n_fallback_shuttle_20yd,0.0,,,285.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_forty_yd_dash,29.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_vertical_jump,33.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_bench_press,0.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_broad_jump,32.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_three_cone_drill,23.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,QB,all,counts,n_fallback_shuttle_20yd,25.0,,,75.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_forty_yd_dash,0.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_vertical_jump,0.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_bench_press,22.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_broad_jump,0.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_three_cone_drill,10.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,RB,all,counts,n_fallback_shuttle_20yd,23.0,,,144.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_forty_yd_dash,0.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_vertical_jump,0.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_bench_press,24.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_broad_jump,0.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_three_cone_drill,32.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,TE,all,counts,n_fallback_shuttle_20yd,29.0,,,105.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_forty_yd_dash,0.0,,,223.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_vertical_jump,0.0,,,223.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_bench_press,17.0,,,223.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_broad_jump,0.0,,,223.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_three_cone_drill,16.0,,,223.0,,,,,reported
+C5,fog is an artifact of dropped z-scores in small cells,2022-2026,WR,all,counts,n_fallback_shuttle_20yd,16.0,,,223.0,,,,,reported
+C6,clubs rely more on non-Combine information,2000-2016,ALL,drafted,complete_testers,pooled_auc_m2,0.739315,0.71822,0.760292,2599.0,1802.0,797.0,,,reported
+C6,clubs rely more on non-Combine information,2000-2016,ALL,drafted,all_rows,pooled_auc_m2,0.728026,0.712895,0.742144,5354.0,3608.0,1746.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted,complete_testers,drafted_share,0.693344,0.675342,0.710775,2599.0,1802.0,797.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted,complete_testers,median_pick_drafted,116.0,111.0,121.0,1802.0,,,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted,others,drafted_share,0.655535,0.637586,0.673052,2755.0,1806.0,949.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted,others,median_pick_drafted,103.0,97.5,108.0,1806.0,,,,,reported
+C6,clubs rely more on non-Combine information,2017-2021,ALL,drafted,complete_testers,pooled_auc_m2,0.780926,0.747991,0.813059,798.0,499.0,299.0,,,reported
+C6,clubs rely more on non-Combine information,2017-2021,ALL,drafted,all_rows,pooled_auc_m2,0.741898,0.718605,0.766741,1729.0,1095.0,634.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted,complete_testers,drafted_share,0.625313,0.591204,0.658222,798.0,499.0,299.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted,complete_testers,median_pick_drafted,123.0,115.0,132.0,499.0,,,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted,others,drafted_share,0.640172,0.608824,0.670368,931.0,596.0,335.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted,others,median_pick_drafted,105.5,98.0,115.0,596.0,,,,,reported
+C6,clubs rely more on non-Combine information,2022-2026,ALL,drafted,complete_testers,pooled_auc_m2,0.756158,0.628017,0.867837,79.0,58.0,21.0,,,reported
+C6,clubs rely more on non-Combine information,2022-2026,ALL,drafted,all_rows,pooled_auc_m2,0.688907,0.659361,0.718097,1572.0,1137.0,435.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted,complete_testers,drafted_share,0.734177,0.62757,0.819067,79.0,58.0,21.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted,complete_testers,median_pick_drafted,122.5,79.0,153.0,58.0,,,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted,others,drafted_share,0.722706,0.699449,0.74482,1493.0,1079.0,414.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted,others,median_pick_drafted,115.0,108.0,123.0,1079.0,,,,,reported
+C9,the 40-yd trend is a back-fill artifact,2000-2016,ALL,drafted,all_rows,pooled_auc_forty_alone,0.691413,0.676253,0.705821,5354.0,3608.0,1746.0,,,40-yd era comparisons use 2017+ only in any deliverable
+C9,the 40-yd trend is a back-fill artifact,2000-2016,ALL,drafted,without_forty_only_pre2017,pooled_auc_forty_alone,0.696639,0.680866,0.711841,4832.0,3244.0,1588.0,,,40-yd era comparisons use 2017+ only in any deliverable
+C9,the 40-yd trend is a back-fill artifact,2017-2021,ALL,drafted,all_rows,pooled_auc_forty_alone,0.698936,0.674114,0.72569,1729.0,1095.0,634.0,,,40-yd era comparisons use 2017+ only in any deliverable
+C9,the 40-yd trend is a back-fill artifact,2022-2026,ALL,drafted,all_rows,pooled_auc_forty_alone,0.662596,0.63157,0.691689,1572.0,1137.0,435.0,,,40-yd era comparisons use 2017+ only in any deliverable
+C6,clubs rely more on non-Combine information,2000-2016,ALL,drafted_raw,complete_testers,pooled_auc_m2,0.735908,0.716,0.756762,2599.0,1789.0,810.0,,,reported
+C6,clubs rely more on non-Combine information,2000-2016,ALL,drafted_raw,all_rows,pooled_auc_m2,0.724875,0.710628,0.738444,5354.0,3582.0,1772.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted_raw,complete_testers,drafted_share,0.688342,0.670268,0.70586,2599.0,1789.0,810.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted_raw,complete_testers,median_pick_drafted,115.0,110.0,119.0,1789.0,,,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted_raw,others,drafted_share,0.650817,0.632817,0.668396,2755.0,1793.0,962.0,,,reported
+C7,complete testers are a selected group,2000-2016,ALL,drafted_raw,others,median_pick_drafted,102.0,97.0,106.0,1793.0,,,,,reported
+C6,clubs rely more on non-Combine information,2017-2021,ALL,drafted_raw,complete_testers,pooled_auc_m2,0.748644,0.713615,0.780566,798.0,470.0,328.0,,,reported
+C6,clubs rely more on non-Combine information,2017-2021,ALL,drafted_raw,all_rows,pooled_auc_m2,0.72175,0.697365,0.745959,1729.0,1058.0,671.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted_raw,complete_testers,drafted_share,0.588972,0.554488,0.622604,798.0,470.0,328.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted_raw,complete_testers,median_pick_drafted,120.0,111.0,130.0,470.0,,,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted_raw,others,drafted_share,0.631579,0.600112,0.661965,931.0,588.0,343.0,,,reported
+C7,complete testers are a selected group,2017-2021,ALL,drafted_raw,others,median_pick_drafted,104.0,97.0,113.0,588.0,,,,,reported
+C6,clubs rely more on non-Combine information,2022-2026,ALL,drafted_raw,complete_testers,pooled_auc_m2,0.627891,0.502704,0.74898,79.0,49.0,30.0,,,reported
+C6,clubs rely more on non-Combine information,2022-2026,ALL,drafted_raw,all_rows,pooled_auc_m2,0.630097,0.599844,0.658199,1572.0,1019.0,553.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted_raw,complete_testers,drafted_share,0.620253,0.510019,0.719335,79.0,49.0,30.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted_raw,complete_testers,median_pick_drafted,111.0,72.0,140.0,49.0,,,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted_raw,others,drafted_share,0.649699,0.625144,0.673485,1493.0,970.0,523.0,,,reported
+C7,complete testers are a selected group,2022-2026,ALL,drafted_raw,others,median_pick_drafted,108.5,101.5,116.0,970.0,,,,,reported
+C9,the 40-yd trend is a back-fill artifact,2000-2016,ALL,drafted_raw,all_rows,pooled_auc_forty_alone,0.687605,0.672422,0.701522,5354.0,3582.0,1772.0,,,"supplied field (C11, side by side): 40-yd era comparisons use 2017+ only in any deliverable"
+C9,the 40-yd trend is a back-fill artifact,2000-2016,ALL,drafted_raw,without_forty_only_pre2017,pooled_auc_forty_alone,0.6929,0.676957,0.708582,4832.0,3220.0,1612.0,,,"supplied field (C11, side by side): 40-yd era comparisons use 2017+ only in any deliverable"
+C9,the 40-yd trend is a back-fill artifact,2017-2021,ALL,drafted_raw,all_rows,pooled_auc_forty_alone,0.684933,0.658421,0.710008,1729.0,1058.0,671.0,,,"supplied field (C11, side by side): 40-yd era comparisons use 2017+ only in any deliverable"
+C9,the 40-yd trend is a back-fill artifact,2022-2026,ALL,drafted_raw,all_rows,pooled_auc_forty_alone,0.617162,0.589737,0.644249,1572.0,1019.0,553.0,,,"supplied field (C11, side by side): 40-yd era comparisons use 2017+ only in any deliverable"
+C10,the position spread is noise,2022-2026,ALL,drafted,primary,sd_segment_auc_single_repeat,0.052102,0.067616,0.106024,,,,,,fails: no detectable spread; section 9 fallback applies (p = 0.7652)
+C10,the position spread is noise,2022-2026,QB,drafted,primary,auc_minus_mean_of_others,-0.068327,-0.222119,0.075734,,,,,,not named as different (Holm p = 1.0000)
+C10,the position spread is noise,2022-2026,RB,drafted,primary,auc_minus_mean_of_others,0.00154,-0.101698,0.096803,,,,,,not named as different (Holm p = 1.0000)
+C10,the position spread is noise,2022-2026,WR,drafted,primary,auc_minus_mean_of_others,0.017285,-0.0652,0.103035,,,,,,not named as different (Holm p = 1.0000)
+C10,the position spread is noise,2022-2026,TE,drafted,primary,auc_minus_mean_of_others,-0.075553,-0.199804,0.056615,,,,,,not named as different (Holm p = 1.0000)
+C10,the position spread is noise,2022-2026,OL,drafted,primary,auc_minus_mean_of_others,0.029495,-0.050858,0.106347,,,,,,not named as different (Holm p = 1.0000)
+C10,the position spread is noise,2022-2026,DL,drafted,primary,auc_minus_mean_of_others,-0.091563,-0.170644,-0.005756,,,,,,not named as different (Holm p = 0.2589)
+C10,the position spread is noise,2022-2026,LB,drafted,primary,auc_minus_mean_of_others,0.105316,0.008622,0.19943,,,,,,not named as different (Holm p = 0.2589)
+C10,the position spread is noise,2022-2026,DB,drafted,primary,auc_minus_mean_of_others,0.081808,0.012237,0.154534,,,,,,not named as different (Holm p = 0.1919)
+C10,the position spread is noise,2022-2026,ALL,drafted_raw,primary,sd_segment_auc_single_repeat,0.071075,0.064671,0.100767,,,,,,"supplied field (C11, side by side): fails: no detectable spread; section 9 fallback applies (p = 0.3596)"
+C10,the position spread is noise,2022-2026,QB,drafted_raw,primary,auc_minus_mean_of_others,0.00603,-0.143385,0.154756,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C10,the position spread is noise,2022-2026,RB,drafted_raw,primary,auc_minus_mean_of_others,0.021247,-0.081343,0.114771,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C10,the position spread is noise,2022-2026,WR,drafted_raw,primary,auc_minus_mean_of_others,0.020589,-0.068855,0.105362,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C10,the position spread is noise,2022-2026,TE,drafted_raw,primary,auc_minus_mean_of_others,-0.089703,-0.223922,0.039415,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C10,the position spread is noise,2022-2026,OL,drafted_raw,primary,auc_minus_mean_of_others,0.013023,-0.066027,0.090859,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C10,the position spread is noise,2022-2026,DL,drafted_raw,primary,auc_minus_mean_of_others,-0.112612,-0.190118,-0.034052,,,,,,"supplied field (C11, side by side): different (Holm p = 0.0480)"
+C10,the position spread is noise,2022-2026,LB,drafted_raw,primary,auc_minus_mean_of_others,0.123079,0.026077,0.218139,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 0.0980)"
+C10,the position spread is noise,2022-2026,DB,drafted_raw,primary,auc_minus_mean_of_others,0.018346,-0.056401,0.093839,,,,,,"supplied field (C11, side by side): not named as different (Holm p = 1.0000)"
+C11,results depend on the draft field,2022-2026,QB,drafted_raw,drafted_raw,fog_shrunk,0.783871,0.63789,0.9402,75.0,52.0,23.0,,,reported
+C11,results depend on the draft field,2022-2026,RB,drafted_raw,drafted_raw,fog_shrunk,0.768547,0.644975,0.900069,144.0,84.0,60.0,3.0,4.0,reported
+C11,results depend on the draft field,2022-2026,WR,drafted_raw,drafted_raw,fog_shrunk,0.765633,0.65281,0.885144,223.0,137.0,86.0,4.0,6.0,reported
+C11,results depend on the draft field,2022-2026,TE,drafted_raw,drafted_raw,fog_shrunk,0.839841,0.697554,0.989111,105.0,73.0,32.0,2.0,2.0,reported
+C11,results depend on the draft field,2022-2026,OL,drafted_raw,drafted_raw,fog_shrunk,0.771404,0.666901,0.881455,285.0,180.0,105.0,5.0,3.0,reported
+C11,results depend on the draft field,2022-2026,DL,drafted_raw,drafted_raw,fog_shrunk,0.913022,0.805317,1.022799,308.0,207.0,101.0,1.0,1.0,reported
+C11,results depend on the draft field,2022-2026,LB,drafted_raw,drafted_raw,fog_shrunk,0.696477,0.5717,0.832611,135.0,85.0,50.0,6.0,7.0,reported
+C11,results depend on the draft field,2022-2026,DB,drafted_raw,drafted_raw,fog_shrunk,0.7657,0.660868,0.876279,297.0,201.0,96.0,7.0,5.0,reported
+C11,results depend on the draft field,2022-2026,ALL,drafted_raw,drafted_raw,spearman_eligible,0.75,,,7.0,,,,,reported
+C11,results depend on the draft field,2022-2026,ALL,drafted_raw,drafted_raw,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): top 3 depends on the draft field (primary top 3: DL, RB, WR; variant: DL, OL, RB)"
+C12,results depend on the 2021 pro days,2017-2021,QB,drafted,without_2021,fog_shrunk,0.728734,0.561593,0.914011,68.0,43.0,25.0,1.0,1.0,reported
+C12,results depend on the 2021 pro days,2017-2021,RB,drafted,without_2021,fog_shrunk,0.508586,0.388211,0.651207,123.0,76.0,47.0,8.0,8.0,reported
+C12,results depend on the 2021 pro days,2017-2021,WR,drafted,without_2021,fog_shrunk,0.589974,0.480966,0.712105,203.0,118.0,85.0,6.0,3.0,reported
+C12,results depend on the 2021 pro days,2017-2021,TE,drafted,without_2021,fog_shrunk,0.582979,0.435677,0.756015,78.0,55.0,23.0,3.0,4.0,reported
+C12,results depend on the 2021 pro days,2017-2021,OL,drafted,without_2021,fog_shrunk,0.704609,0.58262,0.837056,204.0,140.0,64.0,2.0,2.0,reported
+C12,results depend on the 2021 pro days,2017-2021,DL,drafted,without_2021,fog_shrunk,0.518955,0.407359,0.64867,216.0,167.0,49.0,5.0,7.0,reported
+C12,results depend on the 2021 pro days,2017-2021,LB,drafted,without_2021,fog_shrunk,0.53349,0.412849,0.674404,147.0,99.0,48.0,4.0,6.0,reported
+C12,results depend on the 2021 pro days,2017-2021,DB,drafted,without_2021,fog_shrunk,0.551588,0.445,0.672662,255.0,177.0,78.0,7.0,5.0,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted,without_2021,spearman_all_8,0.738095,,,,,,,,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted,without_2021,s_min,4.8125,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,QB,drafted,without_2021,eligible_2022_26,0.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,RB,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,WR,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,TE,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,OL,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,DL,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,LB,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,DB,drafted,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted,without_2021,pooled_auc_m2,0.729167,0.697832,0.757768,1294.0,875.0,419.0,,,reported
+C12,results depend on the 2021 pro days,2017-2021,QB,drafted_raw,without_2021,fog_shrunk,0.701411,0.554313,0.864209,68.0,43.0,25.0,2.0,1.0,reported
+C12,results depend on the 2021 pro days,2017-2021,RB,drafted_raw,without_2021,fog_shrunk,0.537419,0.421464,0.6717,123.0,75.0,48.0,8.0,8.0,reported
+C12,results depend on the 2021 pro days,2017-2021,WR,drafted_raw,without_2021,fog_shrunk,0.593663,0.487951,0.7115,203.0,116.0,87.0,6.0,3.0,reported
+C12,results depend on the 2021 pro days,2017-2021,TE,drafted_raw,without_2021,fog_shrunk,0.586439,0.453493,0.739717,78.0,55.0,23.0,1.0,4.0,reported
+C12,results depend on the 2021 pro days,2017-2021,OL,drafted_raw,without_2021,fog_shrunk,0.677975,0.563629,0.802557,204.0,138.0,66.0,3.0,2.0,reported
+C12,results depend on the 2021 pro days,2017-2021,DL,drafted_raw,without_2021,fog_shrunk,0.546461,0.43858,0.669499,216.0,165.0,51.0,4.0,6.0,reported
+C12,results depend on the 2021 pro days,2017-2021,LB,drafted_raw,without_2021,fog_shrunk,0.543977,0.431253,0.673517,147.0,99.0,48.0,5.0,7.0,reported
+C12,results depend on the 2021 pro days,2017-2021,DB,drafted_raw,without_2021,fog_shrunk,0.553107,0.453097,0.665692,255.0,174.0,81.0,7.0,5.0,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted_raw,without_2021,spearman_all_8,0.619048,,,,,,,,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted_raw,without_2021,s_min,4.765625,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,QB,drafted_raw,without_2021,eligible_2022_26,0.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,RB,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,WR,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,TE,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,OL,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,DL,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,LB,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2022-2026,DB,drafted_raw,without_2021,eligible_2022_26,1.0,,,,,,,,reported
+C12,results depend on the 2021 pro days,2017-2021,ALL,drafted_raw,without_2021,pooled_auc_m2,0.724236,0.695713,0.753008,1294.0,865.0,429.0,,,reported
+C13,Combine attendance differs by position,2000-2016,QB,drafted,primary,share_of_external_client_band_picks_in_sample,0.875,0.779189,0.932822,72.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,RB,drafted,primary,share_of_external_client_band_picks_in_sample,0.901235,0.845592,0.938289,162.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,WR,drafted,primary,share_of_external_client_band_picks_in_sample,0.878173,0.825129,0.91675,197.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,TE,drafted,primary,share_of_external_client_band_picks_in_sample,0.833333,0.743061,0.896315,90.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,OL,drafted,primary,share_of_external_client_band_picks_in_sample,0.854167,0.803938,0.893236,240.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,DL,drafted,primary,share_of_external_client_band_picks_in_sample,0.857143,0.809299,0.894548,259.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,LB,drafted,primary,share_of_external_client_band_picks_in_sample,0.856287,0.795067,0.901485,167.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2000-2016,DB,drafted,primary,share_of_external_client_band_picks_in_sample,0.815385,0.769604,0.853796,325.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,QB,drafted,primary,share_of_external_client_band_picks_in_sample,0.95,0.763869,0.991119,20.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,RB,drafted,primary,share_of_external_client_band_picks_in_sample,0.785714,0.640602,0.882942,42.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,WR,drafted,primary,share_of_external_client_band_picks_in_sample,0.898551,0.805081,0.949983,69.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,TE,drafted,primary,share_of_external_client_band_picks_in_sample,0.913043,0.73204,0.97582,23.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,OL,drafted,primary,share_of_external_client_band_picks_in_sample,0.884058,0.787543,0.940065,69.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,DL,drafted,primary,share_of_external_client_band_picks_in_sample,0.848837,0.758364,0.909479,86.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,LB,drafted,primary,share_of_external_client_band_picks_in_sample,0.826087,0.692766,0.909142,46.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2017-2021,DB,drafted,primary,share_of_external_client_band_picks_in_sample,0.847826,0.760635,0.907135,92.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,QB,drafted,primary,share_of_external_client_band_picks_in_sample,0.933333,0.701835,0.988133,15.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,RB,drafted,primary,share_of_external_client_band_picks_in_sample,0.925,0.801358,0.974164,40.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,WR,drafted,primary,share_of_external_client_band_picks_in_sample,0.964912,0.880792,0.990324,57.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,TE,drafted,primary,share_of_external_client_band_picks_in_sample,0.935484,0.792814,0.982125,31.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,OL,drafted,primary,share_of_external_client_band_picks_in_sample,0.952941,0.885163,0.98155,85.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,DL,drafted,primary,share_of_external_client_band_picks_in_sample,0.850575,0.760954,0.910546,87.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,LB,drafted,primary,share_of_external_client_band_picks_in_sample,0.90625,0.757818,0.967598,32.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C13,Combine attendance differs by position,2022-2026,DB,drafted,primary,share_of_external_client_band_picks_in_sample,0.81,0.722212,0.874852,100.0,,,,,ranking statements are conditional on Combine or pro-day attendance
+C15,fog is low where a segment has many obvious early picks,2022-2026,QB,drafted,client_band_vs_undrafted,fog_shrunk,0.88746,0.603439,1.191145,36.0,14.0,22.0,,,small segment (fewer than 30 client-band picks or undrafted)
+C15,fog is low where a segment has many obvious early picks,2022-2026,RB,drafted,client_band_vs_undrafted,fog_shrunk,0.806777,0.598117,1.034513,87.0,37.0,50.0,3.0,3.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,WR,drafted,client_band_vs_undrafted,fog_shrunk,0.710263,0.540594,0.900332,127.0,55.0,72.0,4.0,4.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,TE,drafted,client_band_vs_undrafted,fog_shrunk,1.053027,0.799482,1.299915,58.0,29.0,29.0,2.0,1.0,small segment (fewer than 30 client-band picks or undrafted)
+C15,fog is low where a segment has many obvious early picks,2022-2026,OL,drafted,client_band_vs_undrafted,fog_shrunk,0.666678,0.511244,0.842622,149.0,81.0,68.0,5.0,6.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,DL,drafted,client_band_vs_undrafted,fog_shrunk,0.978464,0.810559,1.147592,150.0,74.0,76.0,1.0,2.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,LB,drafted,client_band_vs_undrafted,fog_shrunk,0.700827,0.498847,0.93372,73.0,29.0,44.0,6.0,5.0,small segment (fewer than 30 client-band picks or undrafted)
+C15,fog is low where a segment has many obvious early picks,2022-2026,DB,drafted,client_band_vs_undrafted,fog_shrunk,0.50181,0.366214,0.667112,155.0,81.0,74.0,7.0,7.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,ALL,drafted,client_band_vs_undrafted,spearman_eligible,0.928571,,,7.0,,,,,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,ALL,drafted,client_band_vs_undrafted,top3_overlap,3.0,,,,,,,,"top 3 unchanged (primary top 3: DL, RB, WR; variant: DL, RB, WR)"
+C15,fog is low where a segment has many obvious early picks,2022-2026,QB,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.925668,0.661706,1.200474,37.0,14.0,23.0,,,"supplied field (C11, side by side): small segment (fewer than 30 client-band picks or undrafted)"
+C15,fog is low where a segment has many obvious early picks,2022-2026,RB,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.817967,0.624664,1.026445,94.0,34.0,60.0,4.0,3.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,WR,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.807145,0.636152,0.990712,136.0,50.0,86.0,6.0,4.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,TE,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.996045,0.765013,1.227501,60.0,28.0,32.0,2.0,2.0,"supplied field (C11, side by side): small segment (fewer than 30 client-band picks or undrafted)"
+C15,fog is low where a segment has many obvious early picks,2022-2026,OL,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.790267,0.646993,0.943151,178.0,73.0,105.0,3.0,5.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,DL,drafted_raw,client_band_vs_undrafted,fog_shrunk,1.161766,0.990671,1.323659,170.0,69.0,101.0,1.0,1.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,LB,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.785202,0.580052,1.011236,77.0,27.0,50.0,7.0,6.0,"supplied field (C11, side by side): small segment (fewer than 30 client-band picks or undrafted)"
+C15,fog is low where a segment has many obvious early picks,2022-2026,DB,drafted_raw,client_band_vs_undrafted,fog_shrunk,0.669361,0.526262,0.82947,167.0,71.0,96.0,5.0,7.0,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,ALL,drafted_raw,client_band_vs_undrafted,spearman_eligible,0.75,,,7.0,,,,,reported
+C15,fog is low where a segment has many obvious early picks,2022-2026,ALL,drafted_raw,client_band_vs_undrafted,top3_overlap,2.0,,,,,,,,"supplied field (C11, side by side): top 3 differs: show the client-relevant version and revisit FOG_METRIC before Phase 4 (primary top 3: DL, OL, TE; variant: DL, RB, TE)"
+C8,the drop is a break inside 2022-26 or at a scheme change,ALL,ALL,drafted,primary,see fog_by_year.csv and outputs/figures/going_dark_trend,,,,,,,,,"reported as a figure; breaks inspected at 2018, 2021, 2024; no pass rule"

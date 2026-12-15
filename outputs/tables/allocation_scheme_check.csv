@@ -1,0 +1,22 @@
+level,group,position_primary,client_band_picks,years,stakes_shrunk,stakes_lo,stakes_hi,s_min,even_share,eligible,tier,days,days_primary_scheme
+fine_group,C,OL,17.0,5.0,3.851851,2.442811,5.576586,2.961538,6.153846,True,hold,4,
+fine_group,CB,DB,46.0,5.0,8.700187,6.498491,11.21814,2.961538,6.153846,True,increase,11,
+fine_group,DB_unspecified,DB,6.0,5.0,2.012828,1.041376,3.299029,2.961538,6.153846,False,no additional days,0,
+fine_group,DT,DL,27.0,5.0,5.523691,3.803186,7.560197,2.961538,6.153846,True,hold,7,
+fine_group,EDGE,DL,47.0,5.0,8.867371,6.643038,11.407969,2.961538,6.153846,True,increase,12,
+fine_group,G,OL,29.0,5.0,5.858059,4.081263,7.950896,2.961538,6.153846,True,hold,8,
+fine_group,LB_unspecified,LB,29.0,5.0,5.858059,4.081263,7.950896,2.961538,6.153846,True,hold,8,
+fine_group,OT,OL,35.0,5.0,6.861163,4.924544,9.11392,2.961538,6.153846,True,hold,9,
+fine_group,QB,QB,14.0,5.0,3.350299,2.047571,4.968568,2.961538,6.153846,True,hold,2,
+fine_group,RB,RB,37.0,5.0,7.195531,5.20828,9.498946,2.961538,6.153846,True,hold,10,
+fine_group,S,DB,29.0,5.0,5.858059,4.081263,7.950896,2.961538,6.153846,True,hold,8,
+fine_group,TE,TE,29.0,5.0,5.858059,4.081263,7.950896,2.961538,6.153846,True,hold,8,
+fine_group,WR,WR,55.0,5.0,10.204842,7.806621,12.919387,2.961538,6.153846,True,increase,13,
+primary_sum,QB,QB,,,,,,,,,,2,0.0
+primary_sum,RB,RB,,,,,,,,,,10,12.0
+primary_sum,WR,WR,,,,,,,,,,13,15.0
+primary_sum,TE,TE,,,,,,,,,,8,9.0
+primary_sum,OL,OL,,,,,,,,,,21,19.0
+primary_sum,DL,DL,,,,,,,,,,19,18.0
+primary_sum,LB,LB,,,,,,,,,,8,9.0
+primary_sum,DB,DB,,,,,,,,,,19,18.0

@@ -1,0 +1,5 @@
+variant,reading,fog_resid_var,fog_error_var,reliability_fog,dispersion_resid_var,dispersion_error_var,reliability_dispersion,max_observable_partial_r,mde_80,coef_diff_primary_minus_variant,diff_lo,diff_hi
+primary,post hoc (D-046),0.007738,0.00748,0.033337,0.004885,0.00442,0.095307,0.056367,0.486854,,,
+played_only,post hoc (D-046),0.007738,0.00748,0.033337,0.005442,0.00545,0.0,0.0,0.515744,0.119414,-0.035263,0.322569
+raw_field,post hoc (D-046),0.009075,0.007447,0.179407,0.005041,0.004461,0.115081,0.143688,0.421995,0.141328,-0.07107,0.403076
+year_percentile,post hoc (D-046),0.007738,0.00748,0.033337,0.005391,0.004451,0.174442,0.076258,0.530433,-0.001569,-0.160536,0.240765
